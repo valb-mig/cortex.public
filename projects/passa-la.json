@@ -1,0 +1,119 @@
+{
+  "slug": "passa-la",
+  "name": "passa lá?",
+  "tagline": {
+    "pt": "Que ônibus passam perto de onde você vai, e quando, na Região Metropolitana do Recife: no site e num app Android que funciona sem internet.",
+    "en": "Which buses pass near where you are going, and when, in the Recife metro area: on the web and in an Android app that works offline."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-11-23",
+  "tags": [
+    "public-transit",
+    "gtfs",
+    "maps",
+    "recife"
+  ],
+  "targets": [
+    {
+      "kind": "mobile",
+      "os": [
+        "android"
+      ],
+      "download": "https://github.com/passa-la/app/releases/latest/download/passa-la.apk"
+    }
+  ],
+  "repos": [
+    {
+      "name": "site",
+      "org": "passa-la",
+      "visibility": "public",
+      "stack": [
+        "php",
+        "laravel",
+        "postgis",
+        "alpinejs",
+        "tailwindcss",
+        "maplibre"
+      ],
+      "github": {
+        "id": "R_kgDOV5H88w",
+        "topics": [],
+        "languages": {
+          "PHP": 129253,
+          "JavaScript": 39178,
+          "Blade": 38452,
+          "CSS": 1681,
+          "Just": 873,
+          "Dockerfile": 451
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "branch": "main",
+        "archived": false,
+        "created": "2026-11-23T18:58:39Z",
+        "pushed": "2026-11-23T23:49:16Z",
+        "commit": {
+          "sha": "3de9d37a0e3013ff67c5b486465a6d2ad92e0220",
+          "message": "feat: PWA instalável no celular",
+          "at": "2026-11-23T20:54:49Z",
+          "url": "https://github.com/passa-la/site/commit/3de9d37a0e3013ff67c5b486465a6d2ad92e0220"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    },
+    {
+      "name": "app",
+      "org": "passa-la",
+      "visibility": "public",
+      "stack": [
+        "react-native",
+        "expo",
+        "typescript",
+        "maplibre",
+        "kotlin"
+      ],
+      "github": {
+        "id": "R_kgDOV6GEiA",
+        "description": "App Android do passa lá?: linhas e horários de ônibus da Região Metropolitana do Recife, sem servidor",
+        "topics": [],
+        "languages": {
+          "TypeScript": 231230,
+          "Kotlin": 6352,
+          "JavaScript": 166
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "branch": "main",
+        "archived": false,
+        "created": "2026-11-24T13:26:02Z",
+        "pushed": "2026-11-24T18:16:27Z",
+        "release": {
+          "tag": "v0.2.0",
+          "at": "2026-11-24T18:32:04Z"
+        },
+        "ci": "success",
+        "commit": {
+          "sha": "087daff27ffc4a2012a67a8bad2edcfc3df51b75",
+          "message": "feat: ícone do app",
+          "at": "2026-11-24T18:15:55Z",
+          "url": "https://github.com/passa-la/app/commit/087daff27ffc4a2012a67a8bad2edcfc3df51b75"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/passa-la/icon.png",
+    "shots": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "corvo",
+  "name": "corvo",
+  "tagline": {
+    "pt": "Editor de código pequeno e rápido para Linux, escrito em Rust.",
+    "en": "A small, fast code editor for Linux, written in Rust."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-11-16",
+  "tags": [
+    "editor",
+    "desktop",
+    "linux"
+  ],
+  "targets": [
+    {
+      "kind": "desktop",
+      "os": [
+        "linux"
+      ],
+      "install": [
+        "git clone https://github.com/valb-mig/corvo",
+        "cd corvo",
+        "just install"
+      ]
+    }
+  ],
+  "repos": [
+    {
+      "name": "corvo",
+      "visibility": "public",
+      "stack": [
+        "rust",
+        "gpui"
+      ],
+      "github": {
+        "id": "R_kgDOVwzb2Q",
+        "description": "Small, fast code editor in Rust on GPUI, organized around workspaces of linked projects, with agents and a git window",
+        "topics": [
+          "code-editor",
+          "gpui",
+          "lsp",
+          "rust",
+          "wayland",
+          "git"
+        ],
+        "languages": {
+          "Rust": 1671764,
+          "Tree-sitter Query": 2414,
+          "Just": 1459
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-11-16T19:19:25Z",
+        "pushed": "2026-12-03T19:11:55Z",
+        "ci": "success",
+        "commit": {
+          "sha": "d76e86a530e9d4a3f2ded57b3cdea0174e7c0ea6",
+          "message": "feat(chat): images, links and shell commands in a reply can be seen, …",
+          "at": "2026-12-03T17:22:56Z",
+          "url": "https://github.com/valb-mig/corvo/commit/d76e86a530e9d4a3f2ded57b3cdea0174e7c0ea6"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {
+    "pt": "Editor de código pequeno e rápido para Linux, escrito em Rust sobre o [GPUI Kit](https://github.com/longbridge/gpui-kit).\n\nO corvo abre um **workspace**: um conjunto de pastas de projeto lado a lado, com uma delas em primeiro plano. Cada workspace tem cinco janelas que compartilham os mesmos projetos: uma home que mapeia todos eles, o código, o git, um chat com agentes de código e um terminal.\n",
+    "en": "A small, fast code editor for Linux, written in Rust on top of [GPUI Kit](https://github.com/longbridge/gpui-kit).\n\ncorvo opens a **workspace**: a set of project folders linked side by side, with one of them in front. Each workspace gets five windows that share the same projects: a home that maps them, the code, git, a chat with coding agents, and a terminal.\n"
+  },
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/corvo/icon.svg",
+    "shots": []
+  }
+}

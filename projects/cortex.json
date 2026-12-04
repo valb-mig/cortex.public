@@ -1,0 +1,72 @@
+{
+  "slug": "cortex",
+  "name": "Cortex",
+  "tagline": {
+    "pt": "Sistema nervoso pessoal: meus dados num lugar só, uma API sobre eles e eventos que ligam os apps da máquina.",
+    "en": "A personal nervous system: my data in one place, an API over it and events that connect the apps on my machine."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-11-30",
+  "tags": [
+    "personal-api",
+    "self-hosted"
+  ],
+  "repos": [
+    {
+      "name": "sys.cortex",
+      "visibility": "public",
+      "stack": [
+        "nodejs",
+        "typescript",
+        "fastify",
+        "nats"
+      ],
+      "github": {
+        "id": "R_kgDOWCxQjA",
+        "description": "A personal nervous system: serves data.cortex as a read-only API, turns every read and change into a NATS event and collects GitHub data of your repos.",
+        "topics": [
+          "fastify",
+          "jetstream",
+          "nats",
+          "personal-api",
+          "typescript",
+          "github-api",
+          "cortex",
+          "event-driven",
+          "nodejs",
+          "personal-data",
+          "self-hosted"
+        ],
+        "languages": {
+          "TypeScript": 104647,
+          "Shell": 4811
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-12-01T12:43:23Z",
+        "pushed": "2026-12-02T12:27:10Z",
+        "ci": "success",
+        "commit": {
+          "sha": "57117a4bef65c04f36438fb2a1c69144e4bf0f44",
+          "message": "docs: documenta a validação e o push do cortex collect",
+          "at": "2026-12-02T12:27:05Z",
+          "url": "https://github.com/valb-mig/sys.cortex/commit/57117a4bef65c04f36438fb2a1c69144e4bf0f44"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/cortex/icon.svg",
+    "shots": []
+  }
+}
