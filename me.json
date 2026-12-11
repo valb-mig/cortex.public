@@ -1,0 +1,91 @@
+{
+  "name": "Ivalber Souza",
+  "handle": "valb-mig",
+  "role": {
+    "pt": "Backend Developer",
+    "en": "Backend Developer"
+  },
+  "headline": {
+    "pt": "4+ anos construindo sistemas robustos com PHP, DDD e boas práticas de engenharia.",
+    "en": "4+ years building robust systems with PHP, DDD and solid engineering practices."
+  },
+  "links": {
+    "github": "https://github.com/valb-mig",
+    "linkedin": "https://www.linkedin.com/in/valb-mig/",
+    "instagram": "https://www.instagram.com/valb.mig/",
+    "email": "mailto:valb-mig@gmail.com"
+  },
+  "stack": [
+    {
+      "id": "php",
+      "name": "PHP",
+      "kind": "language",
+      "level": 95,
+      "frameworks": [
+        {
+          "id": "laravel",
+          "name": "Laravel",
+          "level": 90
+        },
+        {
+          "id": "symfony",
+          "name": "Symfony",
+          "level": 75
+        },
+        {
+          "id": "laminas",
+          "name": "Laminas",
+          "level": 70
+        }
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "kind": "language",
+      "level": 72,
+      "frameworks": [
+        {
+          "id": "nextjs",
+          "name": "Next.js",
+          "level": 65
+        }
+      ]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "kind": "runtime",
+      "level": 68
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "kind": "database",
+      "level": 88
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "kind": "tool",
+      "level": 92
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "kind": "tool",
+      "level": 85
+    },
+    {
+      "id": "cicd",
+      "name": "CI/CD",
+      "kind": "devops",
+      "level": 78
+    }
+  ],
+  "avatar": "https://valb-mig.github.io/cortex.public/me/avatar.jpg",
+  "about": {
+    "pt": "Sou desenvolvedor backend especializado em PHP com mais de 5 anos de experiência. Tenho forte domínio em arquitetura de software — DDD, MVC, Clean Code, SOLID e Design Patterns — construindo sistemas escaláveis e de fácil manutenção.\n\nAtualmente no Grupo Abraz como Analista de Desenvolvimento, atuando em melhorias de sistemas internos e externos, novos sistemas e integrações complexas entre APIs.\n\nEmbora meu foco seja o backend, quando o projeto exige, viro designer também. Flexibilidade é parte do jogo.\n",
+    "en": "I'm a backend developer specialized in PHP with 4+ years of experience. Strong background in software architecture — DDD, MVC, Clean Code, SOLID and Design Patterns — building scalable and maintainable systems.\n\nCurrently at Grupo Abraz as a Development Analyst, working on internal and external system improvements, new systems and complex API integrations.\n\nAlthough my focus is backend, when the project demands it, I become a designer too. Flexibility is part of the game.\n"
+  }
+}

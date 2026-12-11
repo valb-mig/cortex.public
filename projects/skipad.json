@@ -1,0 +1,58 @@
+{
+  "slug": "skipad",
+  "name": "skipad",
+  "tagline": {
+    "pt": "App Android que pula os anúncios do YouTube sozinho, via AccessibilityService.",
+    "en": "Android app that skips YouTube ads on its own, through AccessibilityService."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-09-10",
+  "tags": [
+    "android",
+    "youtube"
+  ],
+  "repos": [
+    {
+      "name": "skipad",
+      "org": "valb-mig-lab",
+      "visibility": "public",
+      "stack": [
+        "java"
+      ],
+      "github": {
+        "id": "R_kgDOUVzwJw",
+        "description": "App Android que pula anúncios do YouTube automaticamente via AccessibilityService",
+        "topics": [],
+        "languages": {
+          "Java": 6626,
+          "Shell": 2357
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-09-10T23:12:47Z",
+        "pushed": "2026-09-10T23:18:10Z",
+        "release": {
+          "tag": "v1.0",
+          "at": "2026-09-10T23:14:33Z"
+        },
+        "ci": "success"
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/skipad/icon.svg",
+    "shots": [
+      "https://valb-mig.github.io/cortex.public/projects/skipad/shots/01-screenshot.png"
+    ]
+  }
+}

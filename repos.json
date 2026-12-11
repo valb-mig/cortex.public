@@ -1,0 +1,2704 @@
+[
+  {
+    "name": "aco.personal",
+    "org": "acocorp",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOUr4AAg",
+      "description": "Gestão de alunos e treinos para personal trainers: agenda, fases de treino, registro de sessões, tarefas automáticas e link de cadastro para o aluno.",
+      "topics": [
+        "fitness",
+        "laravel",
+        "livewire",
+        "saas",
+        "gym-management",
+        "multi-tenant",
+        "personal-trainer",
+        "php",
+        "postgresql",
+        "tailwindcss",
+        "web-app",
+        "workout-tracker"
+      ],
+      "languages": {
+        "PHP": 749282,
+        "Blade": 691907,
+        "JavaScript": 13741,
+        "CSS": 6202,
+        "Just": 823,
+        "Shell": 565,
+        "Dockerfile": 559
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-09-25T21:00:00Z",
+      "pushed": "2026-12-04T21:00:13Z",
+      "ci": "success",
+      "commit": {
+        "sha": "722ba4ae49d6e321fddbcae9d21e92c2c5e6dbfb",
+        "message": "docs(security): the student's link replaces the sign-up code",
+        "at": "2026-12-03T21:01:49Z",
+        "url": "https://github.com/acocorp/aco.personal/commit/722ba4ae49d6e321fddbcae9d21e92c2c5e6dbfb"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "api-todo-web-app",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOJ2dqyg",
+      "description": "🤖 Backend api for Todo.sh",
+      "topics": [
+        "api",
+        "laravel",
+        "todo"
+      ],
+      "languages": {
+        "PHP": 83706,
+        "JavaScript": 263
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": true,
+      "created": "2023-07-01T18:51:08Z",
+      "pushed": "2023-10-01T07:06:23Z",
+      "commit": {
+        "sha": "b774bdf5e17d81b54132290d8203b8102fd20c08",
+        "message": ":recycle:(refactor): Ajusting requests codes",
+        "at": "2023-10-01T07:06:16Z",
+        "url": "https://github.com/valb-mig/api-todo-web-app/commit/b774bdf5e17d81b54132290d8203b8102fd20c08"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "app.commitable",
+    "visibility": "public",
+    "stack": [
+      "react-native",
+      "expo",
+      "typescript",
+      "kotlin"
+    ],
+    "github": {
+      "id": "R_kgDORw2fuQ",
+      "description": "📊 Habit tracker with GitHub-style contribution grid and native Android widget",
+      "topics": [
+        "android",
+        "app",
+        "habits",
+        "tracking",
+        "contribution-graph",
+        "expo",
+        "habit-tracker",
+        "kotlin",
+        "react-native",
+        "typescript",
+        "widget"
+      ],
+      "languages": {
+        "TypeScript": 60688,
+        "Kotlin": 10729,
+        "Ruby": 3012,
+        "Objective-C++": 2723,
+        "Objective-C": 327,
+        "Swift": 113,
+        "C": 103
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 1,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-03-25T21:42:09Z",
+      "pushed": "2026-07-24T00:38:11Z",
+      "release": {
+        "tag": "v1.0.0",
+        "at": "2026-07-24T00:45:35Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "0ecf25ab0f2d5736f12b586498ba69a39de4ef32",
+        "message": "ci: also publish a stable-named APK asset for latest/download links",
+        "at": "2026-07-24T00:37:56Z",
+        "url": "https://github.com/valb-mig/app.commitable/commit/0ecf25ab0f2d5736f12b586498ba69a39de4ef32"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "app.porto",
+    "visibility": "public",
+    "stack": [
+      "nodejs",
+      "typescript"
+    ],
+    "github": {
+      "id": "R_kgDOVb76OA",
+      "description": "Página inicial da máquina: atalhos, serviços locais (Docker, systemd, Tailscale), logs ao vivo, acessos e monitor de uptime. Node + TypeScript, zero dependências.",
+      "topics": [
+        "dashboard",
+        "docker",
+        "homelab",
+        "linux",
+        "nodejs",
+        "self-hosted",
+        "start-page",
+        "systemd",
+        "tailscale",
+        "typescript",
+        "uptime-monitor",
+        "zero-dependencies"
+      ],
+      "languages": {
+        "TypeScript": 112580,
+        "JavaScript": 93827,
+        "CSS": 28643,
+        "HTML": 12405,
+        "Shell": 911
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-10-29T15:05:39Z",
+      "pushed": "2026-11-07T17:02:26Z",
+      "commit": {
+        "sha": "5d2c50474b46a62788e27abe90ca59efd682ce71",
+        "message": "fix(docker): listagem periódica não acorda o Docker sob demanda",
+        "at": "2026-11-07T17:02:26Z",
+        "url": "https://github.com/valb-mig/app.porto/commit/5d2c50474b46a62788e27abe90ca59efd682ce71"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "app.warden",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTK9BEg",
+      "description": "Hub local pra monitorar e gerenciar processos e containers da sua máquina, start/stop, logs ao vivo e histórico, acessível pelo celular via Tailscale ou localmente.",
+      "topics": [
+        "dashboard",
+        "docker",
+        "monitoring",
+        "process-manager",
+        "self-hosted",
+        "tailscale"
+      ],
+      "languages": {
+        "C#": 414389,
+        "TypeScript": 165546,
+        "Shell": 5549,
+        "CSS": 4310,
+        "Just": 2883,
+        "JavaScript": 559
+      },
+      "stars": 2,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 18,
+      "branch": "main",
+      "archived": true,
+      "created": "2026-07-01T22:37:40Z",
+      "pushed": "2026-07-24T02:14:37Z",
+      "commit": {
+        "sha": "8a0b7c9654139b32a04ececf227569157913a3b0",
+        "message": "docs: atualiza ROADMAP com issues #7-12 concluídas (207 testes verdes)",
+        "at": "2026-07-24T02:11:15Z",
+        "url": "https://github.com/valb-mig/app.warden/commit/8a0b7c9654139b32a04ececf227569157913a3b0"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "astro.valb-blog",
+    "visibility": "public",
+    "stack": [
+      "astro",
+      "react",
+      "typescript",
+      "tailwindcss",
+      "supabase"
+    ],
+    "github": {
+      "id": "R_kgDORrrKHw",
+      "description": "Blog pessoal em Astro com SSR, Supabase, shadcn/ui e pipeline de ingest automático de atividade do GitHub",
+      "homepage": "https://valb-blog.vercel.app/",
+      "topics": [
+        "astro",
+        "blog",
+        "github-actions",
+        "react",
+        "shadcn-ui",
+        "supabase",
+        "tailwindcss",
+        "typescript"
+      ],
+      "languages": {
+        "TypeScript": 333418,
+        "Astro": 113081,
+        "CSS": 3840,
+        "JavaScript": 384
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-03-19T21:04:49Z",
+      "pushed": "2026-12-01T14:54:13Z",
+      "ci": "success",
+      "commit": {
+        "sha": "c0e9f02d529076c501ece81a9737f9860574f0ee",
+        "message": "Ingest: backfill por intervalo, retry de LLM, fork fora de projetos e…",
+        "at": "2026-11-24T15:18:58Z",
+        "url": "https://github.com/valb-mig/astro.valb-blog/commit/c0e9f02d529076c501ece81a9737f9860574f0ee"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2026-07-24T20:57:51Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "ato20",
+    "org": "ato20-org",
+    "visibility": "public",
+    "stack": [
+      "tauri",
+      "rust",
+      "nextjs",
+      "typescript",
+      "tailwindcss",
+      "axum",
+      "sqlite"
+    ],
+    "github": {
+      "id": "R_kgDOUNhhCQ",
+      "description": "VTT gratuito para RPG em LAN, com suporte a VPN e controle de câmera avançado",
+      "homepage": "https://ato20.valbmig.com.br",
+      "topics": [
+        "nextjs",
+        "rpg",
+        "self-hosted",
+        "ttrpg",
+        "vtt"
+      ],
+      "languages": {
+        "TypeScript": 8602157,
+        "Rust": 1958927,
+        "JavaScript": 78716,
+        "Python": 36918,
+        "CSS": 29064,
+        "HTML": 24288,
+        "Shell": 6889
+      },
+      "stars": 3,
+      "forks": 1,
+      "watchers": 0,
+      "issues": 11,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-09-03T19:30:55Z",
+      "pushed": "2026-12-01T23:15:09Z",
+      "release": {
+        "tag": "v1.12.0",
+        "at": "2026-11-01T18:48:32Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "35ba0f99b9258bf38c5e8302d1db2d9763633427",
+        "message": "chore(release): 1.12.0",
+        "at": "2026-11-01T18:34:06Z",
+        "url": "https://github.com/ato20-org/ato20/commit/35ba0f99b9258bf38c5e8302d1db2d9763633427"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2026-09-09T00:45:57Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "ato20.dnd5e.plugin",
+    "org": "ato20-org",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOVLg__w",
+      "description": "Plugin do ATO20 para D&D 5e, em construção: o sistema, o bestiário do SRD 5.1 e os moldes de magia.",
+      "topics": [
+        "ato20",
+        "dnd5e",
+        "plugin",
+        "rpg"
+      ],
+      "languages": {},
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-10-15T21:51:51Z",
+      "pushed": "2026-10-15T21:51:55Z",
+      "commit": {
+        "sha": "4a56099100decb77f34172ff2b4954b629e093b6",
+        "message": "docs: o que o plugin de D&D 5e vai ter",
+        "at": "2026-10-15T21:51:50Z",
+        "url": "https://github.com/ato20-org/ato20.dnd5e.plugin/commit/4a56099100decb77f34172ff2b4954b629e093b6"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "ato20.obs.plugin",
+    "org": "ato20-org",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOU11tBg",
+      "description": "Plugin do ATO20 que leva a mesa para a live no OBS: dados caindo e retratos dos personagens, com fundo transparente.",
+      "topics": [
+        "obs",
+        "plugin",
+        "rpg",
+        "ato20"
+      ],
+      "languages": {
+        "JavaScript": 24784,
+        "HTML": 1905
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-09-30T19:08:11Z",
+      "pushed": "2026-10-19T18:21:29Z",
+      "commit": {
+        "sha": "7e084092add0a537aa94505d88f257d2f3a7f771",
+        "message": "feat: o painel, os ajustes e as páginas da live também em inglês (#2)",
+        "at": "2026-10-19T18:21:26Z",
+        "url": "https://github.com/ato20-org/ato20.obs.plugin/commit/7e084092add0a537aa94505d88f257d2f3a7f771"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "ato20.ordem-paranormal.plugin",
+    "org": "ato20-org",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOVCc7Ug",
+      "description": "Plugin do ATO20 para Ordem Paranormal: a campanha nasce com os atributos, PV/PE/SAN, a ficha de agente e as condições, e a ficha de agente editável em PDF vira personagem.",
+      "topics": [
+        "ato20",
+        "ordem-paranormal",
+        "plugin",
+        "rpg"
+      ],
+      "languages": {},
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 1,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-10-09T13:01:37Z",
+      "pushed": "2026-10-26T19:40:29Z",
+      "commit": {
+        "sha": "8f33d8bf2a6b990a57bc4e21149aef0ac8b0f0bf",
+        "message": "docs: os rituais no README, e de onde vêm",
+        "at": "2026-10-25T18:56:03Z",
+        "url": "https://github.com/ato20-org/ato20.ordem-paranormal.plugin/commit/8f33d8bf2a6b990a57bc4e21149aef0ac8b0f0bf"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "ato20.tormenta20.plugin",
+    "org": "ato20-org",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOVCc8BQ",
+      "description": "Plugin do ATO20 para Tormenta20: a ficha editável em PDF vira personagem, com atributos, PV/PM, perícias, ataques e equipamento.",
+      "topics": [
+        "ato20",
+        "plugin",
+        "rpg",
+        "tormenta20"
+      ],
+      "languages": {},
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-10-09T13:01:45Z",
+      "pushed": "2026-10-19T22:34:55Z",
+      "commit": {
+        "sha": "da6f8eba5df69e28e22fddc8460c3ceeecd49e63",
+        "message": "feat: o sistema de Tormenta20, para a campanha nascer com a ficha",
+        "at": "2026-10-19T16:08:01Z",
+        "url": "https://github.com/ato20-org/ato20.tormenta20.plugin/commit/da6f8eba5df69e28e22fddc8460c3ceeecd49e63"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "next.ato20",
+    "org": "ato20-org",
+    "visibility": "public",
+    "stack": [
+      "nextjs",
+      "react",
+      "typescript",
+      "tailwindcss"
+    ],
+    "github": {
+      "id": "R_kgDOUVNyjA",
+      "description": "Landing page do ATO20 | a sua IDE para RPG de mesa, gratuita.",
+      "homepage": "https://ato20.valbmig.com.br",
+      "topics": [
+        "landing-page",
+        "nextjs",
+        "open-source",
+        "react",
+        "rpg",
+        "rpg-tools",
+        "tabletop-rpg",
+        "tailwindcss",
+        "ttrpg",
+        "typescript"
+      ],
+      "languages": {
+        "TypeScript": 442921,
+        "JavaScript": 23916,
+        "CSS": 9143
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-09-10T15:13:04Z",
+      "pushed": "2026-11-17T01:48:50Z",
+      "ci": "success",
+      "commit": {
+        "sha": "348e55366e7c77b3b45f7d85b9a5f0e247ff57de",
+        "message": "chore: releases.ts com a v1.12.0, e os contribuidores recontados",
+        "at": "2026-11-01T18:57:05Z",
+        "url": "https://github.com/ato20-org/next.ato20/commit/348e55366e7c77b3b45f7d85b9a5f0e247ff57de"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2026-11-01T18:57:34Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "claude-frontend-niche-blueprint",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTWUY7Q",
+      "description": "Claude Code skill + subagents for research-first, niche-grounded frontend design",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "claude-skills",
+        "design-research",
+        "frontend",
+        "subagents",
+        "ui-ux",
+        "web-design"
+      ],
+      "languages": {},
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 1,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-07-12T17:09:18Z",
+      "pushed": "2026-07-13T13:12:37Z",
+      "commit": {
+        "sha": "a77caef8b5f90512909dd88a1ed8a51012729b07",
+        "message": "Add curated visual reference library and auxiliary-page checklist",
+        "at": "2026-07-13T13:12:20Z",
+        "url": "https://github.com/valb-mig/claude-frontend-niche-blueprint/commit/a77caef8b5f90512909dd88a1ed8a51012729b07"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "cordel.app",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTUyj4g",
+      "description": "Kanban self-hosted para TODOs de projetos, consultável e movimentável por agentes (Claude Code) via MCP",
+      "topics": [
+        "claude-code",
+        "kanban",
+        "mcp",
+        "nextjs",
+        "prisma",
+        "self-hosted",
+        "sqlite",
+        "todo-app"
+      ],
+      "languages": {
+        "TypeScript": 73633,
+        "Shell": 809,
+        "Dockerfile": 758,
+        "CSS": 664,
+        "JavaScript": 559
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": true,
+      "created": "2026-07-10T20:09:41Z",
+      "pushed": "2026-07-10T20:49:21Z",
+      "commit": {
+        "sha": "c2a2a4287f7726985e0d4aab8f98e4ac7a4db7fe",
+        "message": "Adiciona tela de backup pra exportar/importar boards",
+        "at": "2026-07-10T20:47:24Z",
+        "url": "https://github.com/valb-mig/cordel.app/commit/c2a2a4287f7726985e0d4aab8f98e4ac7a4db7fe"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "cortex.public",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOWCzing",
+      "description": "Public data of Cortex as static JSON on GitHub Pages: profile, projects and repos, written by sys.cortex from data.cortex.",
+      "homepage": "https://valb-mig.github.io/cortex.public/",
+      "topics": [
+        "cortex",
+        "github-pages",
+        "json",
+        "personal-api",
+        "personal-data",
+        "static-api"
+      ],
+      "languages": {},
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-12-01T13:15:42Z",
+      "pushed": "2026-12-10T17:23:09Z",
+      "ci": "success",
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "at": "2026-12-10T17:24:03Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "corvo",
+    "visibility": "public",
+    "stack": [
+      "rust",
+      "gpui"
+    ],
+    "github": {
+      "id": "R_kgDOVwzb2Q",
+      "description": "Small, fast code editor in Rust on GPUI, organized around workspaces of linked projects, with agents and a git window",
+      "topics": [
+        "code-editor",
+        "gpui",
+        "lsp",
+        "rust",
+        "wayland",
+        "git"
+      ],
+      "languages": {
+        "Rust": 1671764,
+        "Tree-sitter Query": 2414,
+        "Just": 1459
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-16T19:19:25Z",
+      "pushed": "2026-12-10T13:28:19Z",
+      "ci": "success",
+      "commit": {
+        "sha": "d76e86a530e9d4a3f2ded57b3cdea0174e7c0ea6",
+        "message": "feat(chat): images, links and shell commands in a reply can be seen, …",
+        "at": "2026-12-03T17:22:56Z",
+        "url": "https://github.com/valb-mig/corvo/commit/d76e86a530e9d4a3f2ded57b3cdea0174e7c0ea6"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "dumb.db",
+    "visibility": "public",
+    "stack": [
+      "tauri",
+      "rust",
+      "react",
+      "typescript",
+      "tailwindcss",
+      "codemirror",
+      "axum",
+      "sqlx"
+    ],
+    "github": {
+      "id": "R_kgDOV-jcZw",
+      "description": "Client de banco de dados desktop para Linux com servidor MCP para agentes de IA: permissões por operação, fila de aprovação e colunas mascaradas. MySQL, Postgres e SQLite. Beta.",
+      "topics": [
+        "ai-agents",
+        "database-client",
+        "desktop-app",
+        "linux",
+        "mcp",
+        "mcp-server",
+        "mysql",
+        "postgresql",
+        "react",
+        "rust",
+        "sql-client",
+        "sqlite",
+        "tauri"
+      ],
+      "languages": {
+        "TypeScript": 257798,
+        "Rust": 232193,
+        "CSS": 4078,
+        "Shell": 2041,
+        "HTML": 310
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-27T20:27:59Z",
+      "pushed": "2026-12-03T18:46:23Z",
+      "ci": "success",
+      "commit": {
+        "sha": "282d1b93017986fd92cb67be674816392770cff9",
+        "message": "feat: ícone na bandeja do sistema; fechar a janela esconde nela",
+        "at": "2026-12-03T18:40:14Z",
+        "url": "https://github.com/valb-mig/dumb.db/commit/282d1b93017986fd92cb67be674816392770cff9"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "releases",
+    "org": "ecoa-leads",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOU1UG8Q",
+      "description": "ecoa — instaladores do app desktop (Windows e Linux)",
+      "topics": [],
+      "languages": {},
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-09-30T13:38:07Z",
+      "pushed": "2026-09-30T13:54:20Z",
+      "release": {
+        "tag": "v0.1.0",
+        "at": "2026-09-30T13:54:20Z"
+      },
+      "commit": {
+        "sha": "056db8d8dc5a799669f8cc227acdc66247d553a4",
+        "message": "docs: página de downloads do ecoa",
+        "at": "2026-09-30T13:38:06Z",
+        "url": "https://github.com/ecoa-leads/releases/commit/056db8d8dc5a799669f8cc227acdc66247d553a4"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "editr",
+    "visibility": "public",
+    "stack": [
+      "react",
+      "typescript",
+      "vite",
+      "tailwindcss",
+      "fastify",
+      "electron",
+      "claude-agent-sdk"
+    ],
+    "github": {
+      "id": "R_kgDOVOXA3g",
+      "description": "Painel pessoal (PWA) para controlar pelo celular as sessões do Claude Code que rodam no PC",
+      "topics": [
+        "claude-agent-sdk",
+        "claude-code",
+        "fastify",
+        "pwa",
+        "react",
+        "remote-control",
+        "self-hosted",
+        "shadcn-ui",
+        "tailscale",
+        "tailwindcss",
+        "typescript",
+        "vite",
+        "web-push",
+        "websocket"
+      ],
+      "languages": {
+        "TypeScript": 3208542,
+        "Shell": 29596,
+        "CSS": 25157,
+        "JavaScript": 6052,
+        "Python": 3196,
+        "HTML": 854
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": true,
+      "created": "2026-10-18T12:22:54Z",
+      "pushed": "2026-12-03T17:59:26Z",
+      "release": {
+        "tag": "v0.1.1",
+        "at": "2026-11-09T20:27:22Z"
+      },
+      "commit": {
+        "sha": "5749b35477fc4cafc38ce2aeddb1a1cd9617097b",
+        "message": "docs: README explica por que o edit.r foi arquivado",
+        "at": "2026-12-03T17:59:14Z",
+        "url": "https://github.com/valb-mig/editr/commit/5749b35477fc4cafc38ce2aeddb1a1cd9617097b"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "gruvi",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOV5EWUg",
+      "description": "Player pessoal e não oficial de YouTube Music para Android e Linux: fonte de áudio transparente, shows e DJ sets fora do gosto musical e descoberta pelo gosto local.",
+      "topics": [
+        "android",
+        "compose-multiplatform",
+        "desktop-app",
+        "exoplayer",
+        "jetpack-compose",
+        "kotlin",
+        "linux",
+        "local-first",
+        "lyrics",
+        "mpv",
+        "music-player",
+        "youtube-music"
+      ],
+      "languages": {
+        "Kotlin": 914661,
+        "HTML": 3263
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "GPL-3.0",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-23T18:02:31Z",
+      "pushed": "2026-12-09T11:54:54Z",
+      "release": {
+        "tag": "v0.6.0",
+        "at": "2026-11-30T15:52:52Z"
+      },
+      "commit": {
+        "sha": "add697279d8b1d162dc0ac0f63ec158c2cc9b396",
+        "message": "feat(desktop): configurações em seções com armazenamento e sobre",
+        "at": "2026-12-09T11:51:19Z",
+        "url": "https://github.com/valb-mig/gruvi/commit/add697279d8b1d162dc0ac0f63ec158c2cc9b396"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "gtk.code_theme",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOImH3Vg",
+      "description": "🧑‍💻 my GTK theme.",
+      "topics": [
+        "dark-theme",
+        "dotfiles",
+        "gtk",
+        "gtk-theme",
+        "linux-theme"
+      ],
+      "languages": {
+        "CSS": 842997
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2022-12-11T06:56:24Z",
+      "pushed": "2022-12-28T01:44:07Z"
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "js.letterwatch",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDORovLgA",
+      "description": "LetterWatch — Firefox extension that shows where to stream, rent or buy films directly from your Letterboxd watchlist, powered by JustWatch data.",
+      "topics": [
+        "extension",
+        "film",
+        "firefox",
+        "justwatch",
+        "letterboxd"
+      ],
+      "languages": {
+        "JavaScript": 5404,
+        "CSS": 1725
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-03-16T18:30:27Z",
+      "pushed": "2026-03-16T19:12:55Z",
+      "release": {
+        "tag": "v1.0.0",
+        "at": "2026-03-16T18:32:45Z"
+      },
+      "commit": {
+        "sha": "93284bcfa601ab5e3ce2356a9497a5f37f9ccb38",
+        "message": "(chore): add extension ID and license for AMO submission",
+        "at": "2026-03-16T19:12:12Z",
+        "url": "https://github.com/valb-mig/js.letterwatch/commit/93284bcfa601ab5e3ce2356a9497a5f37f9ccb38"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "kt.object-detector-app",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOO7STsg",
+      "description": "App Android de detecção de objetos em tempo real com TensorFlow Lite e Jetpack Compose",
+      "topics": [
+        "android",
+        "camerax",
+        "jetpack-compose",
+        "kotlin",
+        "object-detection",
+        "tensorflow-lite"
+      ],
+      "languages": {
+        "Kotlin": 21513
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 2,
+      "branch": "main",
+      "archived": false,
+      "created": "2025-06-13T20:31:59Z",
+      "pushed": "2025-06-13T21:18:21Z",
+      "commit": {
+        "sha": "44ecbe3a5bf4bcc65a59e4dcdc8c5e85d1e4ca27",
+        "message": "📚(docs): Updating",
+        "at": "2025-06-13T21:18:21Z",
+        "url": "https://github.com/valb-mig/kt.object-detector-app/commit/44ecbe3a5bf4bcc65a59e4dcdc8c5e85d1e4ca27"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "laravel.docker-tailwind",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOMNEx7A",
+      "description": "👓 Step by step to run laravel 11, with docker and tailwind",
+      "topics": [
+        "docker",
+        "laravel",
+        "laravel-tailwind",
+        "tailwindcss"
+      ],
+      "languages": {
+        "JavaScript": 682,
+        "Dockerfile": 648,
+        "Blade": 397,
+        "CSS": 58
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2024-06-23T14:37:08Z",
+      "pushed": "2024-06-23T16:24:57Z",
+      "commit": {
+        "sha": "66213506ae6fb278df5db44294d651f01353b54b",
+        "message": ":books:(docs)",
+        "at": "2024-06-23T16:24:45Z",
+        "url": "https://github.com/valb-mig/laravel.docker-tailwind/commit/66213506ae6fb278df5db44294d651f01353b54b"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "android",
+    "org": "mindblow-org",
+    "visibility": "public",
+    "stack": [
+      "kotlin"
+    ],
+    "github": {
+      "id": "R_kgDOVrF6NA",
+      "description": "O mindblow no Android: casca leve com QR, compartilhar, atalhos e widget",
+      "topics": [
+        "android",
+        "kotlin",
+        "notes",
+        "self-hosted",
+        "tailscale",
+        "webview"
+      ],
+      "languages": {
+        "Kotlin": 24632
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-11T20:35:33Z",
+      "pushed": "2026-11-13T12:24:36Z",
+      "release": {
+        "tag": "v0.3.2",
+        "at": "2026-11-13T12:24:37Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "3bf4d2546a198b1a1d8140278950362b7e98def0",
+        "message": "build: versão 0.3.2",
+        "at": "2026-11-12T19:27:45Z",
+        "url": "https://github.com/mindblow-org/android/commit/3bf4d2546a198b1a1d8140278950362b7e98def0"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "desktop",
+    "org": "mindblow-org",
+    "visibility": "public",
+    "stack": [
+      "tauri",
+      "rust",
+      "svelte",
+      "typescript",
+      "axum",
+      "sqlite"
+    ],
+    "github": {
+      "id": "R_kgDOVq7xnw",
+      "description": "Notas minimalistas que moram numa máquina só e aparecem em todos os seus dispositivos pela tailnet",
+      "topics": [
+        "axum",
+        "notes",
+        "rust",
+        "self-hosted",
+        "sqlite",
+        "svelte",
+        "tailscale",
+        "tauri"
+      ],
+      "languages": {
+        "Rust": 144098,
+        "Svelte": 139331,
+        "TypeScript": 111755,
+        "Shell": 6673,
+        "CSS": 4660,
+        "HTML": 609,
+        "JavaScript": 55
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-11T17:45:47Z",
+      "pushed": "2026-11-23T19:05:51Z",
+      "release": {
+        "tag": "v0.3.6",
+        "at": "2026-11-23T18:59:32Z"
+      },
+      "commit": {
+        "sha": "2218133b1a2cd1ee569f01e494d0a0586b9af000",
+        "message": "test(server): health monta o app antes do cliente http",
+        "at": "2026-11-23T19:01:23Z",
+        "url": "https://github.com/mindblow-org/desktop/commit/2218133b1a2cd1ee569f01e494d0a0586b9af000"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "site",
+    "org": "mindblow-org",
+    "visibility": "public",
+    "stack": [
+      "html",
+      "css",
+      "javascript"
+    ],
+    "github": {
+      "id": "R_kgDOVrC9rA",
+      "description": "Site do mindblow, feito para parecer o próprio app",
+      "homepage": "https://mindblow-org.github.io/site/",
+      "topics": [
+        "landing-page",
+        "static-site",
+        "mindblow"
+      ],
+      "languages": {
+        "HTML": 36190,
+        "CSS": 26541,
+        "JavaScript": 25648
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-11T19:44:05Z",
+      "pushed": "2026-11-12T14:08:04Z",
+      "ci": "success",
+      "commit": {
+        "sha": "f1224baff4489825fcb7303563c12106ea099288",
+        "message": "Download aponta para a v0.3.1 e o Linux instala pelo curl",
+        "at": "2026-11-12T14:06:39Z",
+        "url": "https://github.com/mindblow-org/site/commit/f1224baff4489825fcb7303563c12106ea099288"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "at": "2026-11-12T14:07:52Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "mocha.app",
+    "visibility": "public",
+    "stack": [
+      "tauri",
+      "rust",
+      "react",
+      "typescript",
+      "tailwindcss",
+      "codemirror"
+    ],
+    "github": {
+      "id": "R_kgDOVp5p2A",
+      "description": "Organizador de design de aplicações web por ideia, desktop para Linux: briefing com imagens de referência, blends em HTML versionados e servidor MCP para agentes, em arquivos locais. Em construção.",
+      "topics": [
+        "codemirror",
+        "design-system",
+        "local-first",
+        "mcp",
+        "react",
+        "tauri",
+        "typescript",
+        "ai-agents",
+        "design-tools",
+        "desktop-app",
+        "linux",
+        "mcp-server",
+        "rust",
+        "tailwindcss",
+        "ui-design"
+      ],
+      "languages": {
+        "TypeScript": 359898,
+        "Rust": 35512,
+        "CSS": 10795,
+        "JavaScript": 7610,
+        "Shell": 2688,
+        "HTML": 785
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-10T21:42:08Z",
+      "pushed": "2026-12-10T21:04:40Z",
+      "ci": "success",
+      "commit": {
+        "sha": "f6455af5ccbfcb89f81077465e26e0745c449902",
+        "message": "docs: partes e ícones no vault, no MCP e nos ADRs",
+        "at": "2026-12-10T21:04:31Z",
+        "url": "https://github.com/valb-mig/mocha.app/commit/f6455af5ccbfcb89f81077465e26e0745c449902"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "nextjs.decrypt",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOKr69Mg",
+      "description": "🧟 Decode ciphers, encodings and hashes in the browser: auto-solves chained puzzles, cracks keys and hashes",
+      "homepage": "https://decrypt-kappa.vercel.app",
+      "topics": [
+        "cipher",
+        "nextjs",
+        "typescript",
+        "vercel",
+        "cryptography",
+        "ctf-tools",
+        "decoder",
+        "hash-cracker",
+        "pixel-art",
+        "react"
+      ],
+      "languages": {
+        "TypeScript": 134122,
+        "CSS": 13057
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2023-11-10T16:52:36Z",
+      "pushed": "2026-11-17T15:57:39Z",
+      "ci": "success",
+      "commit": {
+        "sha": "bfe0a93ae96cc4a68a20af94df1f864d496eebc7",
+        "message": ":wrench:(chore): Require Node 22 for Next 16 builds",
+        "at": "2026-11-17T15:56:51Z",
+        "url": "https://github.com/valb-mig/nextjs.decrypt/commit/bfe0a93ae96cc4a68a20af94df1f864d496eebc7"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2026-11-17T15:58:08Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "nextjs.edit.r",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOLXwtKg",
+      "description": "📝 A Simple code editor (Monaco based)",
+      "homepage": "https://edit-r.vercel.app",
+      "topics": [
+        "code-editor",
+        "debugger",
+        "monaco-editor",
+        "nextjs",
+        "text-editor",
+        "tailwindcss"
+      ],
+      "languages": {
+        "JavaScript": 31761,
+        "CSS": 683
+      },
+      "stars": 3,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 3,
+      "branch": "main",
+      "archived": false,
+      "created": "2024-02-25T15:40:44Z",
+      "pushed": "2024-05-13T12:01:08Z",
+      "commit": {
+        "sha": "5e626c969f7d94b6aba3e9b49be03c6a29dc8194",
+        "message": ":bug:(fix): Fixing save file body on localstorage",
+        "at": "2024-04-16T01:42:30Z",
+        "url": "https://github.com/valb-mig/nextjs.edit.r/commit/5e626c969f7d94b6aba3e9b49be03c6a29dc8194"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2024-05-13T12:02:17Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "nextjs.emissao-consciente-digital",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOLBjb2Q",
+      "description": "🧮 Projeto de calculadora de emissão de co2, de acordo com a rota (Faculdade)",
+      "homepage": "https://emissao-consciente-digital.vercel.app",
+      "topics": [
+        "calculator",
+        "co2-emissions",
+        "nextjs",
+        "sass"
+      ],
+      "languages": {
+        "JavaScript": 14442,
+        "SCSS": 1513
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": true,
+      "created": "2024-01-06T17:01:55Z",
+      "pushed": "2024-05-10T11:54:23Z",
+      "commit": {
+        "sha": "7a139bc49c262f97aad3f81560f1ef6fcf341460",
+        "message": ":sparkles:(feat): Ajustando erro de importação do backend",
+        "at": "2024-01-11T02:13:23Z",
+        "url": "https://github.com/valb-mig/nextjs.emissao-consciente-digital/commit/7a139bc49c262f97aad3f81560f1ef6fcf341460"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2024-05-10T11:55:29Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "nextjs.rpg.playground",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOL3bqCQ",
+      "description": "🎲 RPG Playground é um projeto para facilitar sessões de RPG de mesa Online",
+      "topics": [
+        "fantasy",
+        "history",
+        "nextjs",
+        "rpg",
+        "tailwindcss"
+      ],
+      "languages": {
+        "TypeScript": 135422,
+        "JavaScript": 504,
+        "CSS": 140
+      },
+      "stars": 2,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 6,
+      "branch": "main",
+      "archived": false,
+      "created": "2024-05-05T15:52:34Z",
+      "pushed": "2024-11-10T21:16:19Z",
+      "commit": {
+        "sha": "6aa57898352b3e8d02c13567f09bb4d2aef693ec",
+        "message": ":construction:(in progress): Tela de configuração da room",
+        "at": "2024-11-10T21:16:15Z",
+        "url": "https://github.com/valb-mig/nextjs.rpg.playground/commit/6aa57898352b3e8d02c13567f09bb4d2aef693ec"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "failure",
+        "at": "2024-07-05T20:58:16Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "node.rpg.playground.websocket",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOL4k2Iw",
+      "description": "🤖 Websocket dedicado para alimentar minha aplicação de gerenciamento de partidas / sessões de RPG de mesa",
+      "topics": [
+        "docker",
+        "express",
+        "nodejs",
+        "rpg",
+        "typescript",
+        "websocket"
+      ],
+      "languages": {
+        "TypeScript": 7496,
+        "Dockerfile": 168
+      },
+      "stars": 2,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2024-05-08T02:13:40Z",
+      "pushed": "2024-11-10T21:16:28Z",
+      "commit": {
+        "sha": "1e69ba1adf081fb3cdeb846840cda7fcf2d1168b",
+        "message": ":construction:(in progress): Sistema de pins",
+        "at": "2024-11-10T21:15:48Z",
+        "url": "https://github.com/valb-mig/node.rpg.playground.websocket/commit/1e69ba1adf081fb3cdeb846840cda7fcf2d1168b"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "obsidian.estudos",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDORqaOVg",
+      "description": "📚 Documento de estudos e anotações",
+      "topics": [
+        "backend",
+        "notes",
+        "obsidian",
+        "php",
+        "study"
+      ],
+      "languages": {},
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-03-18T13:14:17Z",
+      "pushed": "2026-03-18T13:25:15Z",
+      "commit": {
+        "sha": "68791cc705160f7bd11636e0a698c55f9c87e3c6",
+        "message": "(init)",
+        "at": "2026-03-18T13:25:01Z",
+        "url": "https://github.com/valb-mig/obsidian.estudos/commit/68791cc705160f7bd11636e0a698c55f9c87e3c6"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "app.macro-tracker",
+    "org": "open-foco",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDORsfIng",
+      "description": "📱 Aplicativo React Native de controle de macronutrientes com dark mode minimalista, desenvolvido com Manus AI. Defina metas diárias de calorias, proteínas, carboidratos e gorduras — e acompanhe tudo em tempo real com anel de progresso, gráficos de evolução e calendário de aderência à dieta. Suporte a busca de alimentos via Open Food Facts",
+      "topics": [
+        "expo",
+        "fitness",
+        "health",
+        "macro-tracker",
+        "macros",
+        "manus-ai",
+        "mobile-app",
+        "nutrition",
+        "open-food-facts",
+        "react-native",
+        "trpc",
+        "typescript"
+      ],
+      "languages": {
+        "TypeScript": 231307,
+        "JavaScript": 4232,
+        "CSS": 511
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-03-20T19:50:10Z",
+      "pushed": "2026-07-10T20:55:43Z",
+      "release": {
+        "tag": "1.0.0",
+        "at": "2026-03-23T13:47:20Z"
+      },
+      "commit": {
+        "sha": "55a2c1767744478400454a32bc946f1a30f74e7a",
+        "message": "chore: remove backend/oauth boilerplate and dead code, memoize screen…",
+        "at": "2026-07-09T08:23:17Z",
+        "url": "https://github.com/open-foco/app.macro-tracker/commit/55a2c1767744478400454a32bc946f1a30f74e7a"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "backend.macro-tracker",
+    "org": "open-foco",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTU0Tbw",
+      "topics": [],
+      "languages": {
+        "TypeScript": 32541
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "valb-mig/init-proxy-auth-sync",
+      "archived": false,
+      "created": "2026-07-10T20:56:52Z",
+      "pushed": "2026-07-10T20:57:16Z",
+      "commit": {
+        "sha": "8218ec823c39ab5441b8a724a0f50a54da1b7ffa",
+        "message": "feat: Google auth + granular sync (last-write-wins per record)",
+        "at": "2026-07-10T20:51:53Z",
+        "url": "https://github.com/open-foco/backend.macro-tracker/commit/8218ec823c39ab5441b8a724a0f50a54da1b7ffa"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "gainshot",
+    "org": "open-foco",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTPXoBg",
+      "description": "App mobile de registro de progresso físico com marcador de treino incorporado nas fotos — 100% offline.",
+      "topics": [],
+      "languages": {},
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-07-06T15:21:20Z",
+      "pushed": "2026-07-06T15:38:29Z",
+      "release": {
+        "tag": "1.0",
+        "at": "2026-07-06T15:29:27Z"
+      },
+      "commit": {
+        "sha": "2ca4377698396d031b132490b002a93db1dc0f7f",
+        "message": "docs: update README.md",
+        "at": "2026-07-06T15:38:23Z",
+        "url": "https://github.com/open-foco/gainshot/commit/2ca4377698396d031b132490b002a93db1dc0f7f"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "web.gainshot",
+    "org": "open-foco",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTPUVcw",
+      "description": "Landing page do GainShot: app que transforma a foto de treino em registro de progresso, carimbando o mapa muscular ativado, data, duração e estatísticas diretamente na imagem.",
+      "homepage": "https://gainshot.vercel.app",
+      "topics": [],
+      "languages": {
+        "TypeScript": 58706,
+        "CSS": 2856,
+        "JavaScript": 559
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-07-06T14:30:58Z",
+      "pushed": "2026-07-06T15:33:49Z",
+      "commit": {
+        "sha": "d373f5fb35cb8c9e4e4ed2c19e9107b190aa9c69",
+        "message": "init: first commit",
+        "at": "2026-07-06T15:33:35Z",
+        "url": "https://github.com/open-foco/web.gainshot/commit/d373f5fb35cb8c9e4e4ed2c19e9107b190aa9c69"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2026-07-06T15:36:16Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "site",
+    "org": "passa-la",
+    "visibility": "public",
+    "stack": [
+      "php",
+      "laravel",
+      "postgis",
+      "alpinejs",
+      "tailwindcss",
+      "maplibre"
+    ],
+    "github": {
+      "id": "R_kgDOV5H88w",
+      "topics": [],
+      "languages": {
+        "PHP": 129253,
+        "JavaScript": 39178,
+        "Blade": 38452,
+        "CSS": 1681,
+        "Just": 873,
+        "Dockerfile": 451
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-23T18:58:39Z",
+      "pushed": "2026-11-23T23:49:16Z",
+      "commit": {
+        "sha": "3de9d37a0e3013ff67c5b486465a6d2ad92e0220",
+        "message": "feat: PWA instalável no celular",
+        "at": "2026-11-23T20:54:49Z",
+        "url": "https://github.com/passa-la/site/commit/3de9d37a0e3013ff67c5b486465a6d2ad92e0220"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "passa-la.app",
+    "visibility": "public",
+    "stack": [
+      "react-native",
+      "expo",
+      "nextjs",
+      "typescript",
+      "maplibre",
+      "kotlin"
+    ],
+    "github": {
+      "id": "R_kgDOV6GEiA",
+      "description": "App Android do passa lá?: linhas e horários de ônibus da Região Metropolitana do Recife, sem servidor",
+      "topics": [],
+      "languages": {
+        "TypeScript": 410433,
+        "CSS": 52905,
+        "Kotlin": 6352,
+        "JavaScript": 696
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-24T13:26:02Z",
+      "pushed": "2026-12-10T17:22:34Z",
+      "release": {
+        "tag": "v0.2.0",
+        "at": "2026-11-24T18:32:04Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "c590595fc4df4210890990921f474c14081ba455",
+        "message": "ci: actions nas versões atuais",
+        "at": "2026-12-10T16:48:12Z",
+        "url": "https://github.com/valb-mig/passa-la.app/commit/c590595fc4df4210890990921f474c14081ba455"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "php.eco",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDORiiByA",
+      "description": "📚 A PHP library to handle results, errors and validations.",
+      "homepage": "https://valb-mig.github.io/php.eco/",
+      "topics": [
+        "library",
+        "pattern",
+        "php",
+        "result"
+      ],
+      "languages": {
+        "PHP": 55377
+      },
+      "stars": 2,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 1,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-03-09T16:49:01Z",
+      "pushed": "2026-03-18T19:22:12Z",
+      "release": {
+        "tag": "v4.0.0",
+        "at": "2026-03-18T19:22:56Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "8df3470e00a7fd1e77e35b6424c7bc86e6dfd6e2",
+        "message": "refactor(ensure): change to collect-all validation strategy",
+        "at": "2026-03-18T19:19:34Z",
+        "url": "https://github.com/valb-mig/php.eco/commit/8df3470e00a7fd1e77e35b6424c7bc86e6dfd6e2"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "at": "2026-03-18T19:22:40Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "php.storage",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOODiB4g",
+      "description": "🗂️ Simple PHP docker server to store files",
+      "topics": [
+        "file-storage",
+        "php"
+      ],
+      "languages": {
+        "PHP": 9236,
+        "Dockerfile": 318
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2025-03-05T11:15:23Z",
+      "pushed": "2025-04-20T21:49:21Z",
+      "commit": {
+        "sha": "d1b0b9cc2db855a327b073a1cd8e393289c55303",
+        "message": ":books:(docs): Update Readme",
+        "at": "2025-04-20T21:49:19Z",
+        "url": "https://github.com/valb-mig/php.storage/commit/d1b0b9cc2db855a327b073a1cd8e393289c55303"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "php.teller",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTmUk8Q",
+      "description": "Scanner de docblocks @teller que mapeia regra de negócio documentada em PHP num call graph navegável",
+      "topics": [
+        "business-rules",
+        "call-graph",
+        "developer-tools",
+        "docblocks",
+        "documentation",
+        "php",
+        "php-parser",
+        "static-analysis"
+      ],
+      "languages": {
+        "PHP": 53759,
+        "JavaScript": 26955,
+        "HTML": 22018
+      },
+      "stars": 2,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-07-28T17:22:15Z",
+      "pushed": "2026-07-28T17:34:07Z",
+      "release": {
+        "tag": "v1.0.0",
+        "at": "2026-07-28T17:34:21Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "87b932fcdc87eaa386c6b8df0f6400ebbe48d1f9",
+        "message": "ci: adiciona workflow de CI e padroniza estilo com Pint",
+        "at": "2026-07-28T17:29:15Z",
+        "url": "https://github.com/valb-mig/php.teller/commit/87b932fcdc87eaa386c6b8df0f6400ebbe48d1f9"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "portifolio.sh",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOMGBfLQ",
+      "description": "📖 Bem-vindo(a) ao meu portifólio digital!",
+      "homepage": "https://ivalber-miguel.vercel.app/",
+      "topics": [
+        "nextjs",
+        "tailwindcss",
+        "portfolio"
+      ],
+      "languages": {
+        "TypeScript": 89455,
+        "CSS": 2051,
+        "JavaScript": 227
+      },
+      "stars": 2,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2024-06-07T01:05:00Z",
+      "pushed": "2026-09-08T17:49:55Z",
+      "release": {
+        "tag": "1.0.0",
+        "at": "2026-03-17T15:59:43Z"
+      },
+      "commit": {
+        "sha": "8fd9685415b3faaa90281dbb5f6db6b5caf3aedf",
+        "message": "feat: promoção de Landing Page por R$ 50 no catálogo",
+        "at": "2026-09-08T17:49:51Z",
+        "url": "https://github.com/valb-mig/portifolio.sh/commit/8fd9685415b3faaa90281dbb5f6db6b5caf3aedf"
+      },
+      "deploy": {
+        "environment": "Production – ivalber-souza",
+        "state": "success",
+        "at": "2026-09-08T17:51:40Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "puppet",
+    "visibility": "public",
+    "stack": [
+      "rust",
+      "axum",
+      "svelte",
+      "typescript",
+      "vite",
+      "agent-client-protocol"
+    ],
+    "github": {
+      "id": "R_kgDOWF3HHQ",
+      "description": "Controle remoto das conversas das suas IAs de código, de qualquer aparelho: um serviço em cada máquina e um app só que alcança todas pela sua tailnet. Linux. Em construção.",
+      "topics": [
+        "agent-client-protocol",
+        "ai-agents",
+        "claude-code",
+        "linux",
+        "pwa",
+        "remote-control",
+        "rust",
+        "self-hosted",
+        "svelte",
+        "tailscale"
+      ],
+      "languages": {
+        "Svelte": 43048,
+        "Rust": 40862,
+        "TypeScript": 14338,
+        "CSS": 3065,
+        "Shell": 2361,
+        "JavaScript": 938,
+        "HTML": 906,
+        "Just": 299
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-12-03T18:39:19Z",
+      "pushed": "2026-12-03T20:45:40Z",
+      "release": {
+        "tag": "v0.1.0",
+        "at": "2026-12-03T20:45:02Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "609d66217a28b335e2749fa349afec48ffbdaf59",
+        "message": "docs: selo da última release no README",
+        "at": "2026-12-03T20:45:39Z",
+        "url": "https://github.com/valb-mig/puppet/commit/609d66217a28b335e2749fa349afec48ffbdaf59"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "py.license-plate-hunter",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOO6jXoA",
+      "description": "Reconhecimento de placas de veículos em tempo real com OpenCV + Tesseract OCR",
+      "topics": [
+        "computer-vision",
+        "license-plate-recognition",
+        "opencv",
+        "python",
+        "tesseract-ocr"
+      ],
+      "languages": {
+        "Python": 2390
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2025-06-12T14:22:52Z",
+      "pushed": "2025-06-12T14:23:29Z",
+      "commit": {
+        "sha": "b41304957f8b66ed32e85878bd416cf090348b49",
+        "message": "init",
+        "at": "2025-06-12T14:23:12Z",
+        "url": "https://github.com/valb-mig/py.license-plate-hunter/commit/b41304957f8b66ed32e85878bd416cf090348b49"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "kernel",
+    "org": "rpg-kernel",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOR7cr_w",
+      "topics": [],
+      "languages": {
+        "Makefile": 83
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-04-06T20:03:56Z",
+      "pushed": "2026-04-06T20:11:03Z",
+      "commit": {
+        "sha": "571aafea44ec7bfd171d459c6f5c6787b682ffdb",
+        "message": "docs: Update README",
+        "at": "2026-04-06T20:10:54Z",
+        "url": "https://github.com/rpg-kernel/kernel/commit/571aafea44ec7bfd171d459c6f5c6787b682ffdb"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "php.core",
+    "org": "rpg-kernel",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDORVBXMQ",
+      "description": "🎲 WIP — PHP library for tabletop RPG components.",
+      "topics": [
+        "lib",
+        "php",
+        "rpg"
+      ],
+      "languages": {
+        "PHP": 39839
+      },
+      "stars": 6,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 1,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-02-20T20:34:58Z",
+      "pushed": "2026-04-20T20:07:15Z",
+      "ci": "success",
+      "commit": {
+        "sha": "50c7b1345e57c5614a580f8e14cd4b890606ef1e",
+        "message": "feat: add check entity",
+        "at": "2026-03-23T19:32:48Z",
+        "url": "https://github.com/rpg-kernel/php.core/commit/50c7b1345e57c5614a580f8e14cd4b890606ef1e"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "social-posts-kit",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTR8M0Q",
+      "description": "Agente e skills do Claude Code pra escrever posts de LinkedIn e Instagram sobre seus projetos",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "instagram",
+        "linkedin"
+      ],
+      "languages": {},
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "master",
+      "archived": false,
+      "created": "2026-07-08T16:33:27Z",
+      "pushed": "2026-07-08T17:13:26Z"
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "social.grid",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOVtWnJw",
+      "description": "Painel pessoal (PWA) pra planejar e preparar posts de Instagram e LinkedIn sobre seus projetos: agenda, chat com Claude e servidor MCP. Roda no PC, abre no celular pela tailnet.",
+      "topics": [
+        "claude-agent-sdk",
+        "content-planner",
+        "fastify",
+        "instagram",
+        "linkedin",
+        "local-first",
+        "mcp",
+        "pwa",
+        "react",
+        "self-hosted",
+        "social-media",
+        "tailscale",
+        "tailwindcss",
+        "typescript",
+        "web-push"
+      ],
+      "languages": {
+        "TypeScript": 563759,
+        "CSS": 15705,
+        "Shell": 6356,
+        "HTML": 608
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-13T16:37:13Z",
+      "pushed": "2026-11-16T20:10:57Z",
+      "release": {
+        "tag": "v0.1.7",
+        "at": "2026-11-16T20:11:00Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "9f01cc14cc0cbdfb5d2eeaaf4a0cc42b1e771bf4",
+        "message": "docs: TikTok e YouTube no README, no vault, no MCP, no celular e nos …",
+        "at": "2026-11-16T20:09:26Z",
+        "url": "https://github.com/valb-mig/social.grid/commit/9f01cc14cc0cbdfb5d2eeaaf4a0cc42b1e771bf4"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "style.code_palette",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOH5Z0xA",
+      "description": "🎨 Colorscheme for coding. By me :)",
+      "topics": [
+        "color",
+        "color-scheme",
+        "pastel",
+        "theme"
+      ],
+      "languages": {},
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2022-08-28T19:03:38Z",
+      "pushed": "2022-09-24T00:03:18Z",
+      "commit": {
+        "sha": "1b14783eff6230de53996216ad86282f44be9991",
+        "message": "Update README.md",
+        "at": "2022-08-29T21:20:11Z",
+        "url": "https://github.com/valb-mig/style.code_palette/commit/1b14783eff6230de53996216ad86282f44be9991"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "sys.cortex",
+    "visibility": "public",
+    "stack": [
+      "nodejs",
+      "typescript",
+      "fastify",
+      "nats"
+    ],
+    "github": {
+      "id": "R_kgDOWCxQjA",
+      "description": "A personal nervous system: serves data.cortex as a read-only API, turns every read and change into a NATS event and collects GitHub data of your repos.",
+      "topics": [
+        "fastify",
+        "jetstream",
+        "nats",
+        "personal-api",
+        "typescript",
+        "github-api",
+        "cortex",
+        "event-driven",
+        "nodejs",
+        "personal-data",
+        "self-hosted"
+      ],
+      "languages": {
+        "TypeScript": 104647,
+        "Shell": 4811
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-12-01T12:43:23Z",
+      "pushed": "2026-12-02T12:27:10Z",
+      "ci": "success",
+      "commit": {
+        "sha": "57117a4bef65c04f36438fb2a1c69144e4bf0f44",
+        "message": "docs: documenta a validação e o push do cortex collect",
+        "at": "2026-12-02T12:27:05Z",
+        "url": "https://github.com/valb-mig/sys.cortex/commit/57117a4bef65c04f36438fb2a1c69144e4bf0f44"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "todo-web-app",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOJHKzYA",
+      "description": "📎 (Todo.sh) Todo project made with nextjs (Backend + Frontend)",
+      "homepage": "https://web-app-todo-sh.vercel.app/",
+      "topics": [
+        "frontend",
+        "js",
+        "kanban",
+        "nextjs",
+        "sass",
+        "todo",
+        "todolist",
+        "drag-and-drop"
+      ],
+      "languages": {
+        "JavaScript": 78937,
+        "SCSS": 44637
+      },
+      "stars": 3,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": true,
+      "created": "2023-03-09T00:07:44Z",
+      "pushed": "2023-11-23T09:09:21Z",
+      "release": {
+        "tag": "vercel",
+        "at": "2023-09-07T23:57:38Z"
+      },
+      "commit": {
+        "sha": "04965365bd5d6e6ca22330116eee16f88aa91c4a",
+        "message": ":sparkles:(feat): full implemented kanban",
+        "at": "2023-11-04T20:06:14Z",
+        "url": "https://github.com/valb-mig/todo-web-app/commit/04965365bd5d6e6ca22330116eee16f88aa91c4a"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2023-11-23T09:09:59Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "valb-mig",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOQEXdsw",
+      "homepage": "https://valb-mig.vercel.app",
+      "topics": [],
+      "languages": {
+        "Python": 25803,
+        "JavaScript": 13772
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2025-10-17T14:45:40Z",
+      "pushed": "2026-11-06T13:44:44Z",
+      "commit": {
+        "sha": "5e7d0354d15619ad6d0e030a3ec9cc82ca93099d",
+        "message": "Update README.md",
+        "at": "2026-11-06T13:44:43Z",
+        "url": "https://github.com/valb-mig/valb-mig/commit/5e7d0354d15619ad6d0e030a3ec9cc82ca93099d"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2025-10-20T17:40:50Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "astro.petshop-melhor-amigo",
+    "org": "valb-mig-lab",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOS7tHAg",
+      "description": "Landing page institucional para o Petshop Melhor Amigo — petshop e clínica veterinária em Recife, PE.",
+      "homepage": "https://astro-petshop-melhor-amigo.vercel.app",
+      "topics": [],
+      "languages": {
+        "Astro": 21955,
+        "CSS": 753,
+        "JavaScript": 243,
+        "TypeScript": 166
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-06-15T20:52:40Z",
+      "pushed": "2026-06-16T15:53:13Z",
+      "commit": {
+        "sha": "3b81428a1370cb30fa6406eaff8fe045508de90b",
+        "message": "feat: add favicon and logo images to the project",
+        "at": "2026-06-16T15:53:08Z",
+        "url": "https://github.com/valb-mig-lab/astro.petshop-melhor-amigo/commit/3b81428a1370cb30fa6406eaff8fe045508de90b"
+      },
+      "deploy": {
+        "environment": "Production",
+        "state": "success",
+        "at": "2026-06-16T15:53:28Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "copyguru",
+    "org": "valb-mig-lab",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOUlmbMQ",
+      "description": "Bolinha flutuante no Android com seus textos prontos: toca, escolhe a copy, cola em qualquer app.",
+      "homepage": "https://valb-mig-lab.github.io/copyguru-web/",
+      "topics": [
+        "android",
+        "clipboard",
+        "floating-widget",
+        "jetpack-compose",
+        "kotlin",
+        "productivity",
+        "room"
+      ],
+      "languages": {
+        "Kotlin": 73990
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-09-22T13:33:23Z",
+      "pushed": "2026-11-09T14:46:36Z",
+      "release": {
+        "tag": "v1.0.1",
+        "at": "2026-09-22T17:20:21Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "6fe0bb77550811b6489e6030f9781fb0450ce1d1",
+        "message": "feat(copies): pede os valores de [campos] antes de copiar",
+        "at": "2026-11-09T14:46:33Z",
+        "url": "https://github.com/valb-mig-lab/copyguru/commit/6fe0bb77550811b6489e6030f9781fb0450ce1d1"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "copyguru-web",
+    "org": "valb-mig-lab",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOUltLWA",
+      "description": "Landing page do CopyGuru: HTML e CSS puros, sem build, servida pelo GitHub Pages.",
+      "homepage": "https://valb-mig-lab.github.io/copyguru-web/",
+      "topics": [
+        "android",
+        "css",
+        "github-pages",
+        "html",
+        "landing-page",
+        "static-site"
+      ],
+      "languages": {
+        "CSS": 3519,
+        "HTML": 3185,
+        "JavaScript": 1434
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-09-22T14:30:50Z",
+      "pushed": "2026-09-22T15:03:23Z",
+      "ci": "success",
+      "commit": {
+        "sha": "663c27003f0aef0bde1b1232c8046f167662a63e",
+        "message": "chore: aponta para a org valb-mig-lab",
+        "at": "2026-09-22T15:03:21Z",
+        "url": "https://github.com/valb-mig-lab/copyguru-web/commit/663c27003f0aef0bde1b1232c8046f167662a63e"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "at": "2026-09-22T15:05:13Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "laravel.agenda-facil",
+    "org": "valb-mig-lab",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTB7WFw",
+      "topics": [],
+      "languages": {
+        "Blade": 406900,
+        "PHP": 191655,
+        "HTML": 42756,
+        "CSS": 2072,
+        "Just": 1461,
+        "JavaScript": 762,
+        "Dockerfile": 634,
+        "Shell": 396
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-06-22T15:13:06Z",
+      "pushed": "2026-06-22T20:35:16Z",
+      "commit": {
+        "sha": "868198b9d85f96ac316b30698d16114340a070d5",
+        "message": "feat(agenda): adicionar visões kanban e lista com paginação",
+        "at": "2026-06-22T20:34:25Z",
+        "url": "https://github.com/valb-mig-lab/laravel.agenda-facil/commit/868198b9d85f96ac316b30698d16114340a070d5"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "skipad",
+    "org": "valb-mig-lab",
+    "visibility": "public",
+    "stack": [
+      "java"
+    ],
+    "github": {
+      "id": "R_kgDOUVzwJw",
+      "description": "App Android que pula anúncios do YouTube automaticamente via AccessibilityService",
+      "topics": [],
+      "languages": {
+        "Java": 6626,
+        "Shell": 2357
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-09-10T23:12:47Z",
+      "pushed": "2026-09-10T23:18:10Z",
+      "release": {
+        "tag": "v1.0",
+        "at": "2026-09-10T23:14:33Z"
+      },
+      "ci": "success"
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "valbmig.laminas-php-snippets",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOJrEJNA",
+      "description": "📋 Snippets para o vscode, com o intuito de ajudar devs que usam o laminas framework",
+      "homepage": "https://marketplace.visualstudio.com/items?itemName=valbmig.laminas-php-snippets",
+      "topics": [
+        "laminas",
+        "laminas-mvc",
+        "php",
+        "php-mvc",
+        "php-snippets",
+        "snippets",
+        "sql",
+        "vscode-snippets"
+      ],
+      "languages": {},
+      "stars": 0,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2023-06-03T22:34:31Z",
+      "pushed": "2023-10-11T12:21:53Z",
+      "commit": {
+        "sha": "3925edd6895687cf7c3e4f65198d6845adda66b3",
+        "message": ":books:(docs): Mudando versão do projeto",
+        "at": "2023-10-11T12:21:48Z",
+        "url": "https://github.com/valb-mig/valbmig.laminas-php-snippets/commit/3925edd6895687cf7c3e4f65198d6845adda66b3"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "vibe.radio",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOVzG_zA",
+      "topics": [],
+      "languages": {
+        "TypeScript": 53727,
+        "CSS": 1366,
+        "JavaScript": 465
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2026-11-18T14:02:58Z",
+      "pushed": "2026-11-18T15:29:35Z",
+      "commit": {
+        "sha": "accedbe9c85767dd3dd56046e6e714be5681f1b7",
+        "message": "chore(data): Emotion 98.3 ganha Heart e Genesis",
+        "at": "2026-11-18T15:29:33Z",
+        "url": "https://github.com/valb-mig/vibe.radio/commit/accedbe9c85767dd3dd56046e6e714be5681f1b7"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "vscode-claude-skills",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOTRy1Ag",
+      "description": "VS Code sidebar extension to browse, pin, and open your global, project, and plugin Claude Code skills.",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "sidebar",
+        "typescript",
+        "vscode-extension"
+      ],
+      "languages": {
+        "TypeScript": 16103,
+        "JavaScript": 598
+      },
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "license": "MIT",
+      "branch": "main",
+      "archived": false,
+      "created": "2026-07-08T14:37:50Z",
+      "pushed": "2026-07-08T18:10:59Z",
+      "release": {
+        "tag": "v0.1.1",
+        "at": "2026-07-08T15:28:54Z"
+      },
+      "ci": "success",
+      "commit": {
+        "sha": "ba275b78bd97e7937ac7e491ed34004c98a0e3ce",
+        "message": "docs: fix copyright name in LICENSE",
+        "at": "2026-07-08T18:09:12Z",
+        "url": "https://github.com/valb-mig/vscode-claude-skills/commit/ba275b78bd97e7937ac7e491ed34004c98a0e3ce"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "vscode.code_theme",
+    "visibility": "public",
+    "github": {
+      "id": "R_kgDOH8x8vQ",
+      "description": "❗ Vscode theme based on code palette",
+      "topics": [
+        "dark-theme",
+        "vscode-extension",
+        "vscode-theme"
+      ],
+      "languages": {},
+      "stars": 0,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "branch": "main",
+      "archived": false,
+      "created": "2022-09-06T20:39:07Z",
+      "pushed": "2022-09-28T13:52:49Z",
+      "commit": {
+        "sha": "f2e26e8121ffc774d08e3b761e99a388eb3ff5c2",
+        "message": "Update README.md",
+        "at": "2022-09-28T13:52:49Z",
+        "url": "https://github.com/valb-mig/vscode.code_theme/commit/f2e26e8121ffc774d08e3b761e99a388eb3ff5c2"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  },
+  {
+    "name": "web.commitable",
+    "visibility": "public",
+    "stack": [
+      "html"
+    ],
+    "github": {
+      "id": "R_kgDOTRHqhQ",
+      "description": "Landing page for Commitable — the developer-focused habit tracker",
+      "topics": [
+        "habit-tracker",
+        "landing-page",
+        "commitable"
+      ],
+      "languages": {
+        "HTML": 27356
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "branch": "master",
+      "archived": false,
+      "created": "2026-07-08T03:37:34Z",
+      "pushed": "2026-07-24T00:46:30Z",
+      "ci": "success",
+      "commit": {
+        "sha": "99190537730481e1ce7125fab401ed74f805851b",
+        "message": "fix: point Android download buttons to the latest release APK",
+        "at": "2026-07-24T00:46:29Z",
+        "url": "https://github.com/valb-mig/web.commitable/commit/99190537730481e1ce7125fab401ed74f805851b"
+      },
+      "deploy": {
+        "environment": "github-pages",
+        "state": "success",
+        "at": "2026-07-24T00:47:11Z"
+      }
+    },
+    "assets": {
+      "shots": []
+    }
+  }
+]

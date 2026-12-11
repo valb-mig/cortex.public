@@ -1,0 +1,124 @@
+{
+  "slug": "commitable",
+  "name": "Commitable",
+  "tagline": {
+    "pt": "Rastreador de hábitos para devs, com grade de contribuições no estilo do GitHub e widget nativo no Android.",
+    "en": "Habit tracker for developers, with a GitHub-style contribution grid and a native Android widget."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-03-25",
+  "tags": [
+    "habit-tracker",
+    "android",
+    "widget"
+  ],
+  "repos": [
+    {
+      "name": "app.commitable",
+      "visibility": "public",
+      "stack": [
+        "react-native",
+        "expo",
+        "typescript",
+        "kotlin"
+      ],
+      "github": {
+        "id": "R_kgDORw2fuQ",
+        "description": "📊 Habit tracker with GitHub-style contribution grid and native Android widget",
+        "topics": [
+          "android",
+          "app",
+          "habits",
+          "tracking",
+          "contribution-graph",
+          "expo",
+          "habit-tracker",
+          "kotlin",
+          "react-native",
+          "typescript",
+          "widget"
+        ],
+        "languages": {
+          "TypeScript": 60688,
+          "Kotlin": 10729,
+          "Ruby": 3012,
+          "Objective-C++": 2723,
+          "Objective-C": 327,
+          "Swift": 113,
+          "C": 103
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 1,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-03-25T21:42:09Z",
+        "pushed": "2026-07-24T00:38:11Z",
+        "release": {
+          "tag": "v1.0.0",
+          "at": "2026-07-24T00:45:35Z"
+        },
+        "ci": "success",
+        "commit": {
+          "sha": "0ecf25ab0f2d5736f12b586498ba69a39de4ef32",
+          "message": "ci: also publish a stable-named APK asset for latest/download links",
+          "at": "2026-07-24T00:37:56Z",
+          "url": "https://github.com/valb-mig/app.commitable/commit/0ecf25ab0f2d5736f12b586498ba69a39de4ef32"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    },
+    {
+      "name": "web.commitable",
+      "visibility": "public",
+      "stack": [
+        "html"
+      ],
+      "github": {
+        "id": "R_kgDOTRHqhQ",
+        "description": "Landing page for Commitable — the developer-focused habit tracker",
+        "topics": [
+          "habit-tracker",
+          "landing-page",
+          "commitable"
+        ],
+        "languages": {
+          "HTML": 27356
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "branch": "master",
+        "archived": false,
+        "created": "2026-07-08T03:37:34Z",
+        "pushed": "2026-07-24T00:46:30Z",
+        "ci": "success",
+        "commit": {
+          "sha": "99190537730481e1ce7125fab401ed74f805851b",
+          "message": "fix: point Android download buttons to the latest release APK",
+          "at": "2026-07-24T00:46:29Z",
+          "url": "https://github.com/valb-mig/web.commitable/commit/99190537730481e1ce7125fab401ed74f805851b"
+        },
+        "deploy": {
+          "environment": "github-pages",
+          "state": "success",
+          "at": "2026-07-24T00:47:11Z"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/commitable/icon.png",
+    "shots": []
+  }
+}

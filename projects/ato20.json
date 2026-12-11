@@ -1,0 +1,150 @@
+{
+  "slug": "ato20",
+  "name": "ATO20",
+  "tagline": {
+    "pt": "IDE gratuita para RPG de mesa: um VTT que roda em LAN, com suporte a VPN e controle de câmera avançado.",
+    "en": "A free IDE for tabletop RPG: a VTT that runs over LAN, with VPN support and advanced camera control."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-09-03",
+  "tags": [
+    "rpg",
+    "ttrpg",
+    "vtt",
+    "self-hosted"
+  ],
+  "links": {
+    "site": "https://ato20.valbmig.com.br"
+  },
+  "repos": [
+    {
+      "name": "ato20",
+      "org": "ato20-org",
+      "visibility": "public",
+      "stack": [
+        "tauri",
+        "rust",
+        "nextjs",
+        "typescript",
+        "tailwindcss",
+        "axum",
+        "sqlite"
+      ],
+      "github": {
+        "id": "R_kgDOUNhhCQ",
+        "description": "VTT gratuito para RPG em LAN, com suporte a VPN e controle de câmera avançado",
+        "homepage": "https://ato20.valbmig.com.br",
+        "topics": [
+          "nextjs",
+          "rpg",
+          "self-hosted",
+          "ttrpg",
+          "vtt"
+        ],
+        "languages": {
+          "TypeScript": 8602157,
+          "Rust": 1958927,
+          "JavaScript": 78716,
+          "Python": 36918,
+          "CSS": 29064,
+          "HTML": 24288,
+          "Shell": 6889
+        },
+        "stars": 3,
+        "forks": 1,
+        "watchers": 0,
+        "issues": 11,
+        "branch": "main",
+        "archived": false,
+        "created": "2026-09-03T19:30:55Z",
+        "pushed": "2026-12-01T23:15:09Z",
+        "release": {
+          "tag": "v1.12.0",
+          "at": "2026-11-01T18:48:32Z"
+        },
+        "ci": "success",
+        "commit": {
+          "sha": "35ba0f99b9258bf38c5e8302d1db2d9763633427",
+          "message": "chore(release): 1.12.0",
+          "at": "2026-11-01T18:34:06Z",
+          "url": "https://github.com/ato20-org/ato20/commit/35ba0f99b9258bf38c5e8302d1db2d9763633427"
+        },
+        "deploy": {
+          "environment": "Production",
+          "state": "success",
+          "at": "2026-09-09T00:45:57Z"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    },
+    {
+      "name": "next.ato20",
+      "org": "ato20-org",
+      "visibility": "public",
+      "stack": [
+        "nextjs",
+        "react",
+        "typescript",
+        "tailwindcss"
+      ],
+      "github": {
+        "id": "R_kgDOUVNyjA",
+        "description": "Landing page do ATO20 | a sua IDE para RPG de mesa, gratuita.",
+        "homepage": "https://ato20.valbmig.com.br",
+        "topics": [
+          "landing-page",
+          "nextjs",
+          "open-source",
+          "react",
+          "rpg",
+          "rpg-tools",
+          "tabletop-rpg",
+          "tailwindcss",
+          "ttrpg",
+          "typescript"
+        ],
+        "languages": {
+          "TypeScript": 442921,
+          "JavaScript": 23916,
+          "CSS": 9143
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-09-10T15:13:04Z",
+        "pushed": "2026-11-17T01:48:50Z",
+        "ci": "success",
+        "commit": {
+          "sha": "348e55366e7c77b3b45f7d85b9a5f0e247ff57de",
+          "message": "chore: releases.ts com a v1.12.0, e os contribuidores recontados",
+          "at": "2026-11-01T18:57:05Z",
+          "url": "https://github.com/ato20-org/next.ato20/commit/348e55366e7c77b3b45f7d85b9a5f0e247ff57de"
+        },
+        "deploy": {
+          "environment": "Production",
+          "state": "success",
+          "at": "2026-11-01T18:57:34Z"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/ato20/icon.png",
+    "shots": [
+      "https://valb-mig.github.io/cortex.public/projects/ato20/shots/01-mestre.webp",
+      "https://valb-mig.github.io/cortex.public/projects/ato20/shots/02-espectador.webp",
+      "https://valb-mig.github.io/cortex.public/projects/ato20/shots/03-jogador.webp"
+    ]
+  }
+}

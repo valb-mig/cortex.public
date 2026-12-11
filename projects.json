@@ -1,0 +1,1305 @@
+[
+  {
+    "slug": "ato20",
+    "name": "ATO20",
+    "tagline": {
+      "pt": "IDE gratuita para RPG de mesa: um VTT que roda em LAN, com suporte a VPN e controle de câmera avançado.",
+      "en": "A free IDE for tabletop RPG: a VTT that runs over LAN, with VPN support and advanced camera control."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-09-03",
+    "tags": [
+      "rpg",
+      "ttrpg",
+      "vtt",
+      "self-hosted"
+    ],
+    "links": {
+      "site": "https://ato20.valbmig.com.br"
+    },
+    "repos": [
+      {
+        "name": "ato20",
+        "org": "ato20-org",
+        "visibility": "public",
+        "stack": [
+          "tauri",
+          "rust",
+          "nextjs",
+          "typescript",
+          "tailwindcss",
+          "axum",
+          "sqlite"
+        ],
+        "github": {
+          "id": "R_kgDOUNhhCQ",
+          "description": "VTT gratuito para RPG em LAN, com suporte a VPN e controle de câmera avançado",
+          "homepage": "https://ato20.valbmig.com.br",
+          "topics": [
+            "nextjs",
+            "rpg",
+            "self-hosted",
+            "ttrpg",
+            "vtt"
+          ],
+          "languages": {
+            "TypeScript": 8602157,
+            "Rust": 1958927,
+            "JavaScript": 78716,
+            "Python": 36918,
+            "CSS": 29064,
+            "HTML": 24288,
+            "Shell": 6889
+          },
+          "stars": 3,
+          "forks": 1,
+          "watchers": 0,
+          "issues": 11,
+          "branch": "main",
+          "archived": false,
+          "created": "2026-09-03T19:30:55Z",
+          "pushed": "2026-12-01T23:15:09Z",
+          "release": {
+            "tag": "v1.12.0",
+            "at": "2026-11-01T18:48:32Z"
+          },
+          "ci": "success",
+          "commit": {
+            "sha": "35ba0f99b9258bf38c5e8302d1db2d9763633427",
+            "message": "chore(release): 1.12.0",
+            "at": "2026-11-01T18:34:06Z",
+            "url": "https://github.com/ato20-org/ato20/commit/35ba0f99b9258bf38c5e8302d1db2d9763633427"
+          },
+          "deploy": {
+            "environment": "Production",
+            "state": "success",
+            "at": "2026-09-09T00:45:57Z"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      },
+      {
+        "name": "next.ato20",
+        "org": "ato20-org",
+        "visibility": "public",
+        "stack": [
+          "nextjs",
+          "react",
+          "typescript",
+          "tailwindcss"
+        ],
+        "github": {
+          "id": "R_kgDOUVNyjA",
+          "description": "Landing page do ATO20 | a sua IDE para RPG de mesa, gratuita.",
+          "homepage": "https://ato20.valbmig.com.br",
+          "topics": [
+            "landing-page",
+            "nextjs",
+            "open-source",
+            "react",
+            "rpg",
+            "rpg-tools",
+            "tabletop-rpg",
+            "tailwindcss",
+            "ttrpg",
+            "typescript"
+          ],
+          "languages": {
+            "TypeScript": 442921,
+            "JavaScript": 23916,
+            "CSS": 9143
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-09-10T15:13:04Z",
+          "pushed": "2026-11-17T01:48:50Z",
+          "ci": "success",
+          "commit": {
+            "sha": "348e55366e7c77b3b45f7d85b9a5f0e247ff57de",
+            "message": "chore: releases.ts com a v1.12.0, e os contribuidores recontados",
+            "at": "2026-11-01T18:57:05Z",
+            "url": "https://github.com/ato20-org/next.ato20/commit/348e55366e7c77b3b45f7d85b9a5f0e247ff57de"
+          },
+          "deploy": {
+            "environment": "Production",
+            "state": "success",
+            "at": "2026-11-01T18:57:34Z"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/ato20/icon.png",
+      "shots": [
+        "https://valb-mig.github.io/cortex.public/projects/ato20/shots/01-mestre.webp",
+        "https://valb-mig.github.io/cortex.public/projects/ato20/shots/02-espectador.webp",
+        "https://valb-mig.github.io/cortex.public/projects/ato20/shots/03-jogador.webp"
+      ]
+    }
+  },
+  {
+    "slug": "blog",
+    "name": "blog",
+    "tagline": {
+      "pt": "Blog pessoal com SSR, mini-CMS e um pipeline que transforma os commits do dia em post.",
+      "en": "Personal blog with SSR, a mini CMS and a pipeline that turns the day's commits into a post."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-03-19",
+    "tags": [
+      "blog",
+      "cms",
+      "github-actions"
+    ],
+    "links": {
+      "site": "https://valb-blog.vercel.app/"
+    },
+    "repos": [
+      {
+        "name": "astro.valb-blog",
+        "visibility": "public",
+        "stack": [
+          "astro",
+          "react",
+          "typescript",
+          "tailwindcss",
+          "supabase"
+        ],
+        "github": {
+          "id": "R_kgDORrrKHw",
+          "description": "Blog pessoal em Astro com SSR, Supabase, shadcn/ui e pipeline de ingest automático de atividade do GitHub",
+          "homepage": "https://valb-blog.vercel.app/",
+          "topics": [
+            "astro",
+            "blog",
+            "github-actions",
+            "react",
+            "shadcn-ui",
+            "supabase",
+            "tailwindcss",
+            "typescript"
+          ],
+          "languages": {
+            "TypeScript": 333418,
+            "Astro": 113081,
+            "CSS": 3840,
+            "JavaScript": 384
+          },
+          "stars": 1,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "branch": "main",
+          "archived": false,
+          "created": "2026-03-19T21:04:49Z",
+          "pushed": "2026-12-01T14:54:13Z",
+          "ci": "success",
+          "commit": {
+            "sha": "c0e9f02d529076c501ece81a9737f9860574f0ee",
+            "message": "Ingest: backfill por intervalo, retry de LLM, fork fora de projetos e…",
+            "at": "2026-11-24T15:18:58Z",
+            "url": "https://github.com/valb-mig/astro.valb-blog/commit/c0e9f02d529076c501ece81a9737f9860574f0ee"
+          },
+          "deploy": {
+            "environment": "Production",
+            "state": "success",
+            "at": "2026-07-24T20:57:51Z"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/blog/icon.png",
+      "shots": []
+    }
+  },
+  {
+    "slug": "commitable",
+    "name": "Commitable",
+    "tagline": {
+      "pt": "Rastreador de hábitos para devs, com grade de contribuições no estilo do GitHub e widget nativo no Android.",
+      "en": "Habit tracker for developers, with a GitHub-style contribution grid and a native Android widget."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-03-25",
+    "tags": [
+      "habit-tracker",
+      "android",
+      "widget"
+    ],
+    "repos": [
+      {
+        "name": "app.commitable",
+        "visibility": "public",
+        "stack": [
+          "react-native",
+          "expo",
+          "typescript",
+          "kotlin"
+        ],
+        "github": {
+          "id": "R_kgDORw2fuQ",
+          "description": "📊 Habit tracker with GitHub-style contribution grid and native Android widget",
+          "topics": [
+            "android",
+            "app",
+            "habits",
+            "tracking",
+            "contribution-graph",
+            "expo",
+            "habit-tracker",
+            "kotlin",
+            "react-native",
+            "typescript",
+            "widget"
+          ],
+          "languages": {
+            "TypeScript": 60688,
+            "Kotlin": 10729,
+            "Ruby": 3012,
+            "Objective-C++": 2723,
+            "Objective-C": 327,
+            "Swift": 113,
+            "C": 103
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 1,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-03-25T21:42:09Z",
+          "pushed": "2026-07-24T00:38:11Z",
+          "release": {
+            "tag": "v1.0.0",
+            "at": "2026-07-24T00:45:35Z"
+          },
+          "ci": "success",
+          "commit": {
+            "sha": "0ecf25ab0f2d5736f12b586498ba69a39de4ef32",
+            "message": "ci: also publish a stable-named APK asset for latest/download links",
+            "at": "2026-07-24T00:37:56Z",
+            "url": "https://github.com/valb-mig/app.commitable/commit/0ecf25ab0f2d5736f12b586498ba69a39de4ef32"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      },
+      {
+        "name": "web.commitable",
+        "visibility": "public",
+        "stack": [
+          "html"
+        ],
+        "github": {
+          "id": "R_kgDOTRHqhQ",
+          "description": "Landing page for Commitable — the developer-focused habit tracker",
+          "topics": [
+            "habit-tracker",
+            "landing-page",
+            "commitable"
+          ],
+          "languages": {
+            "HTML": 27356
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "branch": "master",
+          "archived": false,
+          "created": "2026-07-08T03:37:34Z",
+          "pushed": "2026-07-24T00:46:30Z",
+          "ci": "success",
+          "commit": {
+            "sha": "99190537730481e1ce7125fab401ed74f805851b",
+            "message": "fix: point Android download buttons to the latest release APK",
+            "at": "2026-07-24T00:46:29Z",
+            "url": "https://github.com/valb-mig/web.commitable/commit/99190537730481e1ce7125fab401ed74f805851b"
+          },
+          "deploy": {
+            "environment": "github-pages",
+            "state": "success",
+            "at": "2026-07-24T00:47:11Z"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/commitable/icon.png",
+      "shots": []
+    }
+  },
+  {
+    "slug": "cortex",
+    "name": "Cortex",
+    "tagline": {
+      "pt": "Sistema nervoso pessoal: meus dados num lugar só, uma API sobre eles e eventos que ligam os apps da máquina.",
+      "en": "A personal nervous system: my data in one place, an API over it and events that connect the apps on my machine."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-11-30",
+    "tags": [
+      "personal-api",
+      "self-hosted"
+    ],
+    "repos": [
+      {
+        "name": "sys.cortex",
+        "visibility": "public",
+        "stack": [
+          "nodejs",
+          "typescript",
+          "fastify",
+          "nats"
+        ],
+        "github": {
+          "id": "R_kgDOWCxQjA",
+          "description": "A personal nervous system: serves data.cortex as a read-only API, turns every read and change into a NATS event and collects GitHub data of your repos.",
+          "topics": [
+            "fastify",
+            "jetstream",
+            "nats",
+            "personal-api",
+            "typescript",
+            "github-api",
+            "cortex",
+            "event-driven",
+            "nodejs",
+            "personal-data",
+            "self-hosted"
+          ],
+          "languages": {
+            "TypeScript": 104647,
+            "Shell": 4811
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-12-01T12:43:23Z",
+          "pushed": "2026-12-02T12:27:10Z",
+          "ci": "success",
+          "commit": {
+            "sha": "57117a4bef65c04f36438fb2a1c69144e4bf0f44",
+            "message": "docs: documenta a validação e o push do cortex collect",
+            "at": "2026-12-02T12:27:05Z",
+            "url": "https://github.com/valb-mig/sys.cortex/commit/57117a4bef65c04f36438fb2a1c69144e4bf0f44"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/cortex/icon.svg",
+      "shots": []
+    }
+  },
+  {
+    "slug": "corvo",
+    "name": "corvo",
+    "tagline": {
+      "pt": "Editor de código pequeno e rápido para Linux, escrito em Rust.",
+      "en": "A small, fast code editor for Linux, written in Rust."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-11-16",
+    "tags": [
+      "editor",
+      "desktop",
+      "linux"
+    ],
+    "targets": [
+      {
+        "kind": "desktop",
+        "os": [
+          "linux"
+        ],
+        "install": [
+          "git clone https://github.com/valb-mig/corvo",
+          "cd corvo",
+          "just install"
+        ]
+      }
+    ],
+    "repos": [
+      {
+        "name": "corvo",
+        "visibility": "public",
+        "stack": [
+          "rust",
+          "gpui"
+        ],
+        "github": {
+          "id": "R_kgDOVwzb2Q",
+          "description": "Small, fast code editor in Rust on GPUI, organized around workspaces of linked projects, with agents and a git window",
+          "topics": [
+            "code-editor",
+            "gpui",
+            "lsp",
+            "rust",
+            "wayland",
+            "git"
+          ],
+          "languages": {
+            "Rust": 1671764,
+            "Tree-sitter Query": 2414,
+            "Just": 1459
+          },
+          "stars": 1,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-11-16T19:19:25Z",
+          "pushed": "2026-12-10T13:28:19Z",
+          "ci": "success",
+          "commit": {
+            "sha": "d76e86a530e9d4a3f2ded57b3cdea0174e7c0ea6",
+            "message": "feat(chat): images, links and shell commands in a reply can be seen, …",
+            "at": "2026-12-03T17:22:56Z",
+            "url": "https://github.com/valb-mig/corvo/commit/d76e86a530e9d4a3f2ded57b3cdea0174e7c0ea6"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {
+      "pt": "Editor de código pequeno e rápido para Linux, escrito em Rust sobre o [GPUI Kit](https://github.com/longbridge/gpui-kit).\n\nO corvo abre um **workspace**: um conjunto de pastas de projeto lado a lado, com uma delas em primeiro plano. Cada workspace tem cinco janelas que compartilham os mesmos projetos: uma home que mapeia todos eles, o código, o git, um chat com agentes de código e um terminal.\n",
+      "en": "A small, fast code editor for Linux, written in Rust on top of [GPUI Kit](https://github.com/longbridge/gpui-kit).\n\ncorvo opens a **workspace**: a set of project folders linked side by side, with one of them in front. Each workspace gets five windows that share the same projects: a home that maps them, the code, git, a chat with coding agents, and a terminal.\n"
+    },
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/corvo/icon.svg",
+      "shots": []
+    }
+  },
+  {
+    "slug": "dumb.db",
+    "name": "dumb.db",
+    "tagline": {
+      "pt": "Cliente de banco de dados desktop para Linux, com servidor MCP para agentes de IA.",
+      "en": "Desktop database client for Linux, with an MCP server for AI agents."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-11-27",
+    "tags": [
+      "database-client",
+      "mcp",
+      "mysql",
+      "postgresql",
+      "sqlite",
+      "linux"
+    ],
+    "repos": [
+      {
+        "name": "dumb.db",
+        "visibility": "public",
+        "stack": [
+          "tauri",
+          "rust",
+          "react",
+          "typescript",
+          "tailwindcss",
+          "codemirror",
+          "axum",
+          "sqlx"
+        ],
+        "github": {
+          "id": "R_kgDOV-jcZw",
+          "description": "Client de banco de dados desktop para Linux com servidor MCP para agentes de IA: permissões por operação, fila de aprovação e colunas mascaradas. MySQL, Postgres e SQLite. Beta.",
+          "topics": [
+            "ai-agents",
+            "database-client",
+            "desktop-app",
+            "linux",
+            "mcp",
+            "mcp-server",
+            "mysql",
+            "postgresql",
+            "react",
+            "rust",
+            "sql-client",
+            "sqlite",
+            "tauri"
+          ],
+          "languages": {
+            "TypeScript": 257798,
+            "Rust": 232193,
+            "CSS": 4078,
+            "Shell": 2041,
+            "HTML": 310
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-11-27T20:27:59Z",
+          "pushed": "2026-12-03T18:46:23Z",
+          "ci": "success",
+          "commit": {
+            "sha": "282d1b93017986fd92cb67be674816392770cff9",
+            "message": "feat: ícone na bandeja do sistema; fechar a janela esconde nela",
+            "at": "2026-12-03T18:40:14Z",
+            "url": "https://github.com/valb-mig/dumb.db/commit/282d1b93017986fd92cb67be674816392770cff9"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/dumb.db/icon.png",
+      "shots": []
+    }
+  },
+  {
+    "slug": "editr",
+    "name": "editr",
+    "tagline": {
+      "pt": "Painel pessoal (PWA) para controlar pelo celular as sessões do Claude Code que rodam no PC.",
+      "en": "Personal PWA to control, from the phone, the Claude Code sessions running on the PC."
+    },
+    "status": "archived",
+    "visibility": "public",
+    "started": "2026-10-18",
+    "tags": [
+      "claude-code",
+      "pwa",
+      "remote-control",
+      "self-hosted",
+      "tailscale"
+    ],
+    "repos": [
+      {
+        "name": "editr",
+        "visibility": "public",
+        "stack": [
+          "react",
+          "typescript",
+          "vite",
+          "tailwindcss",
+          "fastify",
+          "electron",
+          "claude-agent-sdk"
+        ],
+        "github": {
+          "id": "R_kgDOVOXA3g",
+          "description": "Painel pessoal (PWA) para controlar pelo celular as sessões do Claude Code que rodam no PC",
+          "topics": [
+            "claude-agent-sdk",
+            "claude-code",
+            "fastify",
+            "pwa",
+            "react",
+            "remote-control",
+            "self-hosted",
+            "shadcn-ui",
+            "tailscale",
+            "tailwindcss",
+            "typescript",
+            "vite",
+            "web-push",
+            "websocket"
+          ],
+          "languages": {
+            "TypeScript": 3208542,
+            "Shell": 29596,
+            "CSS": 25157,
+            "JavaScript": 6052,
+            "Python": 3196,
+            "HTML": 854
+          },
+          "stars": 1,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "branch": "main",
+          "archived": true,
+          "created": "2026-10-18T12:22:54Z",
+          "pushed": "2026-12-03T17:59:26Z",
+          "release": {
+            "tag": "v0.1.1",
+            "at": "2026-11-09T20:27:22Z"
+          },
+          "commit": {
+            "sha": "5749b35477fc4cafc38ce2aeddb1a1cd9617097b",
+            "message": "docs: README explica por que o edit.r foi arquivado",
+            "at": "2026-12-03T17:59:14Z",
+            "url": "https://github.com/valb-mig/editr/commit/5749b35477fc4cafc38ce2aeddb1a1cd9617097b"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/editr/icon.svg",
+      "shots": []
+    }
+  },
+  {
+    "slug": "mindblow",
+    "name": "mindblow",
+    "tagline": {
+      "pt": "Notas minimalistas e self-hosted: moram numa máquina só e chegam ao desktop e ao Android pela tailnet.",
+      "en": "Minimal self-hosted notes: they live on one machine and reach desktop and Android over the tailnet."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-11-11",
+    "tags": [
+      "notes",
+      "self-hosted",
+      "tailscale",
+      "android"
+    ],
+    "links": {
+      "site": "https://mindblow-org.github.io/site/"
+    },
+    "repos": [
+      {
+        "name": "desktop",
+        "org": "mindblow-org",
+        "visibility": "public",
+        "stack": [
+          "tauri",
+          "rust",
+          "svelte",
+          "typescript",
+          "axum",
+          "sqlite"
+        ],
+        "github": {
+          "id": "R_kgDOVq7xnw",
+          "description": "Notas minimalistas que moram numa máquina só e aparecem em todos os seus dispositivos pela tailnet",
+          "topics": [
+            "axum",
+            "notes",
+            "rust",
+            "self-hosted",
+            "sqlite",
+            "svelte",
+            "tailscale",
+            "tauri"
+          ],
+          "languages": {
+            "Rust": 144098,
+            "Svelte": 139331,
+            "TypeScript": 111755,
+            "Shell": 6673,
+            "CSS": 4660,
+            "HTML": 609,
+            "JavaScript": 55
+          },
+          "stars": 1,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-11-11T17:45:47Z",
+          "pushed": "2026-11-23T19:05:51Z",
+          "release": {
+            "tag": "v0.3.6",
+            "at": "2026-11-23T18:59:32Z"
+          },
+          "commit": {
+            "sha": "2218133b1a2cd1ee569f01e494d0a0586b9af000",
+            "message": "test(server): health monta o app antes do cliente http",
+            "at": "2026-11-23T19:01:23Z",
+            "url": "https://github.com/mindblow-org/desktop/commit/2218133b1a2cd1ee569f01e494d0a0586b9af000"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      },
+      {
+        "name": "android",
+        "org": "mindblow-org",
+        "visibility": "public",
+        "stack": [
+          "kotlin"
+        ],
+        "github": {
+          "id": "R_kgDOVrF6NA",
+          "description": "O mindblow no Android: casca leve com QR, compartilhar, atalhos e widget",
+          "topics": [
+            "android",
+            "kotlin",
+            "notes",
+            "self-hosted",
+            "tailscale",
+            "webview"
+          ],
+          "languages": {
+            "Kotlin": 24632
+          },
+          "stars": 1,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-11-11T20:35:33Z",
+          "pushed": "2026-11-13T12:24:36Z",
+          "release": {
+            "tag": "v0.3.2",
+            "at": "2026-11-13T12:24:37Z"
+          },
+          "ci": "success",
+          "commit": {
+            "sha": "3bf4d2546a198b1a1d8140278950362b7e98def0",
+            "message": "build: versão 0.3.2",
+            "at": "2026-11-12T19:27:45Z",
+            "url": "https://github.com/mindblow-org/android/commit/3bf4d2546a198b1a1d8140278950362b7e98def0"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      },
+      {
+        "name": "site",
+        "org": "mindblow-org",
+        "visibility": "public",
+        "stack": [
+          "html",
+          "css",
+          "javascript"
+        ],
+        "github": {
+          "id": "R_kgDOVrC9rA",
+          "description": "Site do mindblow, feito para parecer o próprio app",
+          "homepage": "https://mindblow-org.github.io/site/",
+          "topics": [
+            "landing-page",
+            "static-site",
+            "mindblow"
+          ],
+          "languages": {
+            "HTML": 36190,
+            "CSS": 26541,
+            "JavaScript": 25648
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-11-11T19:44:05Z",
+          "pushed": "2026-11-12T14:08:04Z",
+          "ci": "success",
+          "commit": {
+            "sha": "f1224baff4489825fcb7303563c12106ea099288",
+            "message": "Download aponta para a v0.3.1 e o Linux instala pelo curl",
+            "at": "2026-11-12T14:06:39Z",
+            "url": "https://github.com/mindblow-org/site/commit/f1224baff4489825fcb7303563c12106ea099288"
+          },
+          "deploy": {
+            "environment": "github-pages",
+            "state": "success",
+            "at": "2026-11-12T14:07:52Z"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/mindblow/icon.svg",
+      "shots": [
+        "https://valb-mig.github.io/cortex.public/projects/mindblow/shots/01-grid.png",
+        "https://valb-mig.github.io/cortex.public/projects/mindblow/shots/02-board.png",
+        "https://valb-mig.github.io/cortex.public/projects/mindblow/shots/03-mobile.png"
+      ]
+    }
+  },
+  {
+    "slug": "mocha",
+    "name": "mocha",
+    "tagline": {
+      "pt": "Organizador de design de aplicações web por ideia, com servidor MCP para agentes aplicarem o design.",
+      "en": "Design organizer for web apps, one idea at a time, with an MCP server for agents to apply the design."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-11-10",
+    "tags": [
+      "design-system",
+      "local-first",
+      "mcp"
+    ],
+    "repos": [
+      {
+        "name": "mocha.app",
+        "visibility": "public",
+        "stack": [
+          "tauri",
+          "rust",
+          "react",
+          "typescript",
+          "tailwindcss",
+          "codemirror"
+        ],
+        "github": {
+          "id": "R_kgDOVp5p2A",
+          "description": "Organizador de design de aplicações web por ideia, desktop para Linux: briefing com imagens de referência, blends em HTML versionados e servidor MCP para agentes, em arquivos locais. Em construção.",
+          "topics": [
+            "codemirror",
+            "design-system",
+            "local-first",
+            "mcp",
+            "react",
+            "tauri",
+            "typescript",
+            "ai-agents",
+            "design-tools",
+            "desktop-app",
+            "linux",
+            "mcp-server",
+            "rust",
+            "tailwindcss",
+            "ui-design"
+          ],
+          "languages": {
+            "TypeScript": 359898,
+            "Rust": 35512,
+            "CSS": 10795,
+            "JavaScript": 7610,
+            "Shell": 2688,
+            "HTML": 785
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-11-10T21:42:08Z",
+          "pushed": "2026-12-10T21:04:40Z",
+          "ci": "success",
+          "commit": {
+            "sha": "f6455af5ccbfcb89f81077465e26e0745c449902",
+            "message": "docs: partes e ícones no vault, no MCP e nos ADRs",
+            "at": "2026-12-10T21:04:31Z",
+            "url": "https://github.com/valb-mig/mocha.app/commit/f6455af5ccbfcb89f81077465e26e0745c449902"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/mocha/icon.svg",
+      "shots": [
+        "https://valb-mig.github.io/cortex.public/projects/mocha/shots/01-ideia.png",
+        "https://valb-mig.github.io/cortex.public/projects/mocha/shots/02-ideias.png",
+        "https://valb-mig.github.io/cortex.public/projects/mocha/shots/03-blend.png",
+        "https://valb-mig.github.io/cortex.public/projects/mocha/shots/04-paleta.png",
+        "https://valb-mig.github.io/cortex.public/projects/mocha/shots/05-fontes.png"
+      ]
+    }
+  },
+  {
+    "slug": "passa-la",
+    "name": "passa lá?",
+    "tagline": {
+      "pt": "Que ônibus passam perto de onde você vai, e quando, na Região Metropolitana do Recife: no site e num app Android que funciona sem internet.",
+      "en": "Which buses pass near where you are going, and when, in the Recife metro area: on the web and in an Android app that works offline."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-11-23",
+    "tags": [
+      "public-transit",
+      "gtfs",
+      "maps",
+      "recife"
+    ],
+    "targets": [
+      {
+        "kind": "mobile",
+        "os": [
+          "android"
+        ],
+        "download": "https://github.com/valb-mig/passa-la.app/releases/latest/download/passa-la.apk"
+      }
+    ],
+    "repos": [
+      {
+        "name": "passa-la.app",
+        "visibility": "public",
+        "stack": [
+          "react-native",
+          "expo",
+          "nextjs",
+          "typescript",
+          "maplibre",
+          "kotlin"
+        ],
+        "github": {
+          "id": "R_kgDOV6GEiA",
+          "description": "App Android do passa lá?: linhas e horários de ônibus da Região Metropolitana do Recife, sem servidor",
+          "topics": [],
+          "languages": {
+            "TypeScript": 410433,
+            "CSS": 52905,
+            "Kotlin": 6352,
+            "JavaScript": 696
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "branch": "main",
+          "archived": false,
+          "created": "2026-11-24T13:26:02Z",
+          "pushed": "2026-12-10T17:22:34Z",
+          "release": {
+            "tag": "v0.2.0",
+            "at": "2026-11-24T18:32:04Z"
+          },
+          "ci": "success",
+          "commit": {
+            "sha": "c590595fc4df4210890990921f474c14081ba455",
+            "message": "ci: actions nas versões atuais",
+            "at": "2026-12-10T16:48:12Z",
+            "url": "https://github.com/valb-mig/passa-la.app/commit/c590595fc4df4210890990921f474c14081ba455"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      },
+      {
+        "name": "site",
+        "org": "passa-la",
+        "visibility": "public",
+        "stack": [
+          "php",
+          "laravel",
+          "postgis",
+          "alpinejs",
+          "tailwindcss",
+          "maplibre"
+        ],
+        "github": {
+          "id": "R_kgDOV5H88w",
+          "topics": [],
+          "languages": {
+            "PHP": 129253,
+            "JavaScript": 39178,
+            "Blade": 38452,
+            "CSS": 1681,
+            "Just": 873,
+            "Dockerfile": 451
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "branch": "main",
+          "archived": false,
+          "created": "2026-11-23T18:58:39Z",
+          "pushed": "2026-11-23T23:49:16Z",
+          "commit": {
+            "sha": "3de9d37a0e3013ff67c5b486465a6d2ad92e0220",
+            "message": "feat: PWA instalável no celular",
+            "at": "2026-11-23T20:54:49Z",
+            "url": "https://github.com/passa-la/site/commit/3de9d37a0e3013ff67c5b486465a6d2ad92e0220"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/passa-la/icon.png",
+      "shots": []
+    }
+  },
+  {
+    "slug": "porto",
+    "name": "porto",
+    "tagline": {
+      "pt": "Página inicial da máquina: atalhos, serviços locais, logs ao vivo e monitor de uptime.",
+      "en": "Start page for the machine: shortcuts, local services, live logs and an uptime monitor."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-10-29",
+    "tags": [
+      "dashboard",
+      "homelab",
+      "self-hosted",
+      "docker",
+      "systemd",
+      "tailscale"
+    ],
+    "repos": [
+      {
+        "name": "app.porto",
+        "visibility": "public",
+        "stack": [
+          "nodejs",
+          "typescript"
+        ],
+        "github": {
+          "id": "R_kgDOVb76OA",
+          "description": "Página inicial da máquina: atalhos, serviços locais (Docker, systemd, Tailscale), logs ao vivo, acessos e monitor de uptime. Node + TypeScript, zero dependências.",
+          "topics": [
+            "dashboard",
+            "docker",
+            "homelab",
+            "linux",
+            "nodejs",
+            "self-hosted",
+            "start-page",
+            "systemd",
+            "tailscale",
+            "typescript",
+            "uptime-monitor",
+            "zero-dependencies"
+          ],
+          "languages": {
+            "TypeScript": 112580,
+            "JavaScript": 93827,
+            "CSS": 28643,
+            "HTML": 12405,
+            "Shell": 911
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-10-29T15:05:39Z",
+          "pushed": "2026-11-07T17:02:26Z",
+          "commit": {
+            "sha": "5d2c50474b46a62788e27abe90ca59efd682ce71",
+            "message": "fix(docker): listagem periódica não acorda o Docker sob demanda",
+            "at": "2026-11-07T17:02:26Z",
+            "url": "https://github.com/valb-mig/app.porto/commit/5d2c50474b46a62788e27abe90ca59efd682ce71"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/porto/icon.svg",
+      "shots": [
+        "https://valb-mig.github.io/cortex.public/projects/porto/shots/01-inicio.png",
+        "https://valb-mig.github.io/cortex.public/projects/porto/shots/02-servicos.png",
+        "https://valb-mig.github.io/cortex.public/projects/porto/shots/03-servico-logs.png",
+        "https://valb-mig.github.io/cortex.public/projects/porto/shots/04-acessos.png",
+        "https://valb-mig.github.io/cortex.public/projects/porto/shots/05-sistema.png"
+      ]
+    }
+  },
+  {
+    "slug": "puppet",
+    "name": "puppet",
+    "tagline": {
+      "pt": "Controle remoto das conversas das suas IAs de código, de qualquer aparelho.",
+      "en": "Remote control for the conversations of your coding AIs, from any device."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-12-03",
+    "tags": [
+      "agent-client-protocol",
+      "claude-code",
+      "pwa",
+      "remote-control",
+      "self-hosted",
+      "tailscale"
+    ],
+    "repos": [
+      {
+        "name": "puppet",
+        "visibility": "public",
+        "stack": [
+          "rust",
+          "axum",
+          "svelte",
+          "typescript",
+          "vite",
+          "agent-client-protocol"
+        ],
+        "github": {
+          "id": "R_kgDOWF3HHQ",
+          "description": "Controle remoto das conversas das suas IAs de código, de qualquer aparelho: um serviço em cada máquina e um app só que alcança todas pela sua tailnet. Linux. Em construção.",
+          "topics": [
+            "agent-client-protocol",
+            "ai-agents",
+            "claude-code",
+            "linux",
+            "pwa",
+            "remote-control",
+            "rust",
+            "self-hosted",
+            "svelte",
+            "tailscale"
+          ],
+          "languages": {
+            "Svelte": 43048,
+            "Rust": 40862,
+            "TypeScript": 14338,
+            "CSS": 3065,
+            "Shell": 2361,
+            "JavaScript": 938,
+            "HTML": 906,
+            "Just": 299
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-12-03T18:39:19Z",
+          "pushed": "2026-12-03T20:45:40Z",
+          "release": {
+            "tag": "v0.1.0",
+            "at": "2026-12-03T20:45:02Z"
+          },
+          "ci": "success",
+          "commit": {
+            "sha": "609d66217a28b335e2749fa349afec48ffbdaf59",
+            "message": "docs: selo da última release no README",
+            "at": "2026-12-03T20:45:39Z",
+            "url": "https://github.com/valb-mig/puppet/commit/609d66217a28b335e2749fa349afec48ffbdaf59"
+          }
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/puppet/icon.svg",
+      "shots": []
+    }
+  },
+  {
+    "slug": "skipad",
+    "name": "skipad",
+    "tagline": {
+      "pt": "App Android que pula os anúncios do YouTube sozinho, via AccessibilityService.",
+      "en": "Android app that skips YouTube ads on its own, through AccessibilityService."
+    },
+    "status": "active",
+    "visibility": "public",
+    "started": "2026-09-10",
+    "tags": [
+      "android",
+      "youtube"
+    ],
+    "repos": [
+      {
+        "name": "skipad",
+        "org": "valb-mig-lab",
+        "visibility": "public",
+        "stack": [
+          "java"
+        ],
+        "github": {
+          "id": "R_kgDOUVzwJw",
+          "description": "App Android que pula anúncios do YouTube automaticamente via AccessibilityService",
+          "topics": [],
+          "languages": {
+            "Java": 6626,
+            "Shell": 2357
+          },
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "issues": 0,
+          "license": "MIT",
+          "branch": "main",
+          "archived": false,
+          "created": "2026-09-10T23:12:47Z",
+          "pushed": "2026-09-10T23:18:10Z",
+          "release": {
+            "tag": "v1.0",
+            "at": "2026-09-10T23:14:33Z"
+          },
+          "ci": "success"
+        },
+        "assets": {
+          "shots": []
+        }
+      }
+    ],
+    "about": {},
+    "assets": {
+      "icon": "https://valb-mig.github.io/cortex.public/projects/skipad/icon.svg",
+      "shots": [
+        "https://valb-mig.github.io/cortex.public/projects/skipad/shots/01-screenshot.png"
+      ]
+    }
+  }
+]

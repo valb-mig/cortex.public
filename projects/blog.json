@@ -1,0 +1,81 @@
+{
+  "slug": "blog",
+  "name": "blog",
+  "tagline": {
+    "pt": "Blog pessoal com SSR, mini-CMS e um pipeline que transforma os commits do dia em post.",
+    "en": "Personal blog with SSR, a mini CMS and a pipeline that turns the day's commits into a post."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-03-19",
+  "tags": [
+    "blog",
+    "cms",
+    "github-actions"
+  ],
+  "links": {
+    "site": "https://valb-blog.vercel.app/"
+  },
+  "repos": [
+    {
+      "name": "astro.valb-blog",
+      "visibility": "public",
+      "stack": [
+        "astro",
+        "react",
+        "typescript",
+        "tailwindcss",
+        "supabase"
+      ],
+      "github": {
+        "id": "R_kgDORrrKHw",
+        "description": "Blog pessoal em Astro com SSR, Supabase, shadcn/ui e pipeline de ingest automático de atividade do GitHub",
+        "homepage": "https://valb-blog.vercel.app/",
+        "topics": [
+          "astro",
+          "blog",
+          "github-actions",
+          "react",
+          "shadcn-ui",
+          "supabase",
+          "tailwindcss",
+          "typescript"
+        ],
+        "languages": {
+          "TypeScript": 333418,
+          "Astro": 113081,
+          "CSS": 3840,
+          "JavaScript": 384
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "branch": "main",
+        "archived": false,
+        "created": "2026-03-19T21:04:49Z",
+        "pushed": "2026-12-01T14:54:13Z",
+        "ci": "success",
+        "commit": {
+          "sha": "c0e9f02d529076c501ece81a9737f9860574f0ee",
+          "message": "Ingest: backfill por intervalo, retry de LLM, fork fora de projetos e…",
+          "at": "2026-11-24T15:18:58Z",
+          "url": "https://github.com/valb-mig/astro.valb-blog/commit/c0e9f02d529076c501ece81a9737f9860574f0ee"
+        },
+        "deploy": {
+          "environment": "Production",
+          "state": "success",
+          "at": "2026-07-24T20:57:51Z"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/blog/icon.png",
+    "shots": []
+  }
+}
