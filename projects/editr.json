@@ -1,0 +1,87 @@
+{
+  "slug": "editr",
+  "name": "editr",
+  "tagline": {
+    "pt": "Painel pessoal (PWA) para controlar pelo celular as sessões do Claude Code que rodam no PC.",
+    "en": "Personal PWA to control, from the phone, the Claude Code sessions running on the PC."
+  },
+  "status": "archived",
+  "visibility": "public",
+  "started": "2026-10-18",
+  "tags": [
+    "claude-code",
+    "pwa",
+    "remote-control",
+    "self-hosted",
+    "tailscale"
+  ],
+  "repos": [
+    {
+      "name": "editr",
+      "visibility": "public",
+      "stack": [
+        "react",
+        "typescript",
+        "vite",
+        "tailwindcss",
+        "fastify",
+        "electron",
+        "claude-agent-sdk"
+      ],
+      "github": {
+        "id": "R_kgDOVOXA3g",
+        "description": "Painel pessoal (PWA) para controlar pelo celular as sessões do Claude Code que rodam no PC",
+        "topics": [
+          "claude-agent-sdk",
+          "claude-code",
+          "fastify",
+          "pwa",
+          "react",
+          "remote-control",
+          "self-hosted",
+          "shadcn-ui",
+          "tailscale",
+          "tailwindcss",
+          "typescript",
+          "vite",
+          "web-push",
+          "websocket"
+        ],
+        "languages": {
+          "TypeScript": 3208542,
+          "Shell": 29596,
+          "CSS": 25157,
+          "JavaScript": 6052,
+          "Python": 3196,
+          "HTML": 854
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "branch": "main",
+        "archived": true,
+        "created": "2026-10-18T12:22:54Z",
+        "pushed": "2026-12-03T17:59:26Z",
+        "release": {
+          "tag": "v0.1.1",
+          "at": "2026-11-09T20:27:22Z"
+        },
+        "commit": {
+          "sha": "5749b35477fc4cafc38ce2aeddb1a1cd9617097b",
+          "message": "docs: README explica por que o edit.r foi arquivado",
+          "at": "2026-12-03T17:59:14Z",
+          "url": "https://github.com/valb-mig/editr/commit/5749b35477fc4cafc38ce2aeddb1a1cd9617097b"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/editr/icon.svg",
+    "shots": []
+  }
+}

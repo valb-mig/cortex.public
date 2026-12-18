@@ -1,0 +1,81 @@
+{
+  "slug": "aco.personal",
+  "name": "aço.personal",
+  "tagline": {
+    "pt": "Gestão de alunos e treinos para personal trainers: agenda, fases de treino, registro de sessões e uma área para o aluno ver o próprio treino.",
+    "en": "Client and workout management for personal trainers: schedule, training phases, session logs and an area where clients see their own workouts."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-09-25",
+  "tags": [
+    "fitness",
+    "personal-trainer",
+    "workout-tracker",
+    "saas"
+  ],
+  "repos": [
+    {
+      "name": "aco.personal",
+      "org": "acocorp",
+      "visibility": "public",
+      "stack": [
+        "php",
+        "laravel",
+        "livewire",
+        "tailwindcss",
+        "postgresql"
+      ],
+      "github": {
+        "id": "R_kgDOUr4AAg",
+        "description": "Gestão de alunos e treinos para personal trainers: agenda, fases de treino, registro de sessões, tarefas automáticas e link de cadastro para o aluno.",
+        "topics": [
+          "fitness",
+          "laravel",
+          "livewire",
+          "saas",
+          "gym-management",
+          "multi-tenant",
+          "personal-trainer",
+          "php",
+          "postgresql",
+          "tailwindcss",
+          "web-app",
+          "workout-tracker"
+        ],
+        "languages": {
+          "PHP": 871011,
+          "Blade": 789110,
+          "JavaScript": 17874,
+          "CSS": 6524,
+          "Just": 892,
+          "Shell": 565,
+          "Dockerfile": 559
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "branch": "main",
+        "archived": false,
+        "created": "2026-09-25T21:00:00Z",
+        "pushed": "2026-12-14T20:48:56Z",
+        "ci": "success",
+        "commit": {
+          "sha": "687bc5291e4ef821deaed86fdd7ce048ab123fae",
+          "message": "feat(client): start the workout and follow it set by set",
+          "at": "2026-12-14T20:34:19Z",
+          "url": "https://github.com/acocorp/aco.personal/commit/687bc5291e4ef821deaed86fdd7ce048ab123fae"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "cover": "https://valb-mig.github.io/cortex.public/projects/aco.personal/cover.png",
+    "shots": []
+  }
+}

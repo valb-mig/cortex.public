@@ -1,0 +1,118 @@
+{
+  "slug": "gruvi",
+  "name": "gruvi",
+  "tagline": {
+    "pt": "Player não oficial de YouTube Music para Android, Linux e Windows, com a fonte do áudio à vista e mixes montados só com o que você ouve.",
+    "en": "An unofficial YouTube Music player for Android, Linux and Windows that shows where the audio comes from and builds mixes only from what you listen to."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-11-23",
+  "tags": [
+    "music-player",
+    "youtube-music",
+    "local-first",
+    "android",
+    "linux",
+    "windows"
+  ],
+  "targets": [
+    {
+      "kind": "mobile",
+      "os": [
+        "android"
+      ],
+      "download": "https://github.com/valb-mig/gruvi/releases/latest/download/gruvi.apk"
+    },
+    {
+      "kind": "desktop",
+      "os": [
+        "linux"
+      ],
+      "install": [
+        "curl -fsSL https://raw.githubusercontent.com/valb-mig/gruvi/main/install.sh | sh"
+      ]
+    },
+    {
+      "kind": "desktop",
+      "os": [
+        "windows"
+      ],
+      "install": [
+        "irm https://raw.githubusercontent.com/valb-mig/gruvi/main/install.ps1 | iex"
+      ]
+    }
+  ],
+  "repos": [
+    {
+      "name": "gruvi",
+      "visibility": "public",
+      "stack": [
+        "kotlin",
+        "jetpack-compose",
+        "compose-multiplatform",
+        "media3",
+        "room",
+        "sqlite"
+      ],
+      "github": {
+        "id": "R_kgDOV5EWUg",
+        "description": "Player pessoal e não oficial de YouTube Music para Android, Linux e Windows: fonte de áudio transparente, shows e DJ sets fora do gosto musical e descoberta pelo gosto local.",
+        "topics": [
+          "android",
+          "compose-multiplatform",
+          "desktop-app",
+          "exoplayer",
+          "jetpack-compose",
+          "kotlin",
+          "linux",
+          "local-first",
+          "lyrics",
+          "mpv",
+          "music-player",
+          "youtube-music",
+          "windows"
+        ],
+        "languages": {
+          "Kotlin": 1381799,
+          "HTML": 3263,
+          "Shell": 2563,
+          "PowerShell": 1689
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 8,
+        "license": "GPL-3.0",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-11-23T18:02:31Z",
+        "pushed": "2026-12-17T19:37:24Z",
+        "release": {
+          "tag": "v0.11.3",
+          "at": "2026-12-17T19:37:25Z"
+        },
+        "commit": {
+          "sha": "d22349bbec6a02b9faa8cd7163013b57f48bf637",
+          "message": "chore(desktop): versão 0.5.4",
+          "at": "2026-12-17T19:29:24Z",
+          "url": "https://github.com/valb-mig/gruvi/commit/d22349bbec6a02b9faa8cd7163013b57f48bf637"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/gruvi/icon.png",
+    "shots": [
+      "https://valb-mig.github.io/cortex.public/projects/gruvi/shots/01-inicio.png",
+      "https://valb-mig.github.io/cortex.public/projects/gruvi/shots/02-player.png",
+      "https://valb-mig.github.io/cortex.public/projects/gruvi/shots/03-celular-inicio.png",
+      "https://valb-mig.github.io/cortex.public/projects/gruvi/shots/04-celular-player.png",
+      "https://valb-mig.github.io/cortex.public/projects/gruvi/shots/05-celular-biblioteca.png"
+    ]
+  }
+}
