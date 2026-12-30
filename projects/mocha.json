@@ -1,0 +1,89 @@
+{
+  "slug": "mocha",
+  "name": "mocha",
+  "tagline": {
+    "pt": "Organizador de design de aplicações web por ideia, com servidor MCP para agentes aplicarem o design.",
+    "en": "Design organizer for web apps, one idea at a time, with an MCP server for agents to apply the design."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-11-10",
+  "tags": [
+    "design-system",
+    "local-first",
+    "mcp"
+  ],
+  "repos": [
+    {
+      "name": "mocha.app",
+      "visibility": "public",
+      "stack": [
+        "tauri",
+        "rust",
+        "react",
+        "typescript",
+        "tailwindcss",
+        "codemirror"
+      ],
+      "github": {
+        "id": "R_kgDOVp5p2A",
+        "description": "Organizador de design de aplicações web por ideia, desktop para Linux: briefing com imagens de referência, blends em HTML versionados e servidor MCP para agentes, em arquivos locais. Em construção.",
+        "topics": [
+          "codemirror",
+          "design-system",
+          "local-first",
+          "mcp",
+          "react",
+          "tauri",
+          "typescript",
+          "ai-agents",
+          "design-tools",
+          "desktop-app",
+          "linux",
+          "mcp-server",
+          "rust",
+          "tailwindcss",
+          "ui-design"
+        ],
+        "languages": {
+          "TypeScript": 359898,
+          "Rust": 35512,
+          "CSS": 10795,
+          "JavaScript": 7610,
+          "Shell": 2688,
+          "HTML": 785
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-11-10T21:42:08Z",
+        "pushed": "2026-12-10T21:04:40Z",
+        "ci": "success",
+        "commit": {
+          "sha": "f6455af5ccbfcb89f81077465e26e0745c449902",
+          "message": "docs: partes e ícones no vault, no MCP e nos ADRs",
+          "at": "2026-12-10T21:04:31Z",
+          "url": "https://github.com/valb-mig/mocha.app/commit/f6455af5ccbfcb89f81077465e26e0745c449902"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/mocha/icon.svg",
+    "shots": [
+      "https://valb-mig.github.io/cortex.public/projects/mocha/shots/01-ideia.png",
+      "https://valb-mig.github.io/cortex.public/projects/mocha/shots/02-ideias.png",
+      "https://valb-mig.github.io/cortex.public/projects/mocha/shots/03-blend.png",
+      "https://valb-mig.github.io/cortex.public/projects/mocha/shots/04-paleta.png",
+      "https://valb-mig.github.io/cortex.public/projects/mocha/shots/05-fontes.png"
+    ]
+  }
+}

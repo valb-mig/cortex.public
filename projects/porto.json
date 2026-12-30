@@ -1,0 +1,83 @@
+{
+  "slug": "porto",
+  "name": "porto",
+  "tagline": {
+    "pt": "Página inicial da máquina: atalhos, serviços locais, logs ao vivo e monitor de uptime.",
+    "en": "Start page for the machine: shortcuts, local services, live logs and an uptime monitor."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-10-29",
+  "tags": [
+    "dashboard",
+    "homelab",
+    "self-hosted",
+    "docker",
+    "systemd",
+    "tailscale"
+  ],
+  "repos": [
+    {
+      "name": "app.porto",
+      "visibility": "public",
+      "stack": [
+        "nodejs",
+        "typescript"
+      ],
+      "github": {
+        "id": "R_kgDOVb76OA",
+        "description": "Página inicial da máquina: atalhos, serviços locais (Docker, systemd, Tailscale), logs ao vivo, acessos e monitor de uptime. Node + TypeScript, zero dependências.",
+        "topics": [
+          "dashboard",
+          "docker",
+          "homelab",
+          "linux",
+          "nodejs",
+          "self-hosted",
+          "start-page",
+          "systemd",
+          "tailscale",
+          "typescript",
+          "uptime-monitor",
+          "zero-dependencies"
+        ],
+        "languages": {
+          "TypeScript": 112580,
+          "JavaScript": 93827,
+          "CSS": 28643,
+          "HTML": 12405,
+          "Shell": 911
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-10-29T15:05:39Z",
+        "pushed": "2026-11-07T17:02:26Z",
+        "commit": {
+          "sha": "5d2c50474b46a62788e27abe90ca59efd682ce71",
+          "message": "fix(docker): listagem periódica não acorda o Docker sob demanda",
+          "at": "2026-11-07T17:02:26Z",
+          "url": "https://github.com/valb-mig/app.porto/commit/5d2c50474b46a62788e27abe90ca59efd682ce71"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/porto/icon.svg",
+    "shots": [
+      "https://valb-mig.github.io/cortex.public/projects/porto/shots/01-inicio.png",
+      "https://valb-mig.github.io/cortex.public/projects/porto/shots/02-servicos.png",
+      "https://valb-mig.github.io/cortex.public/projects/porto/shots/03-servico-logs.png",
+      "https://valb-mig.github.io/cortex.public/projects/porto/shots/04-acessos.png",
+      "https://valb-mig.github.io/cortex.public/projects/porto/shots/05-sistema.png"
+    ]
+  }
+}

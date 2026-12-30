@@ -1,0 +1,185 @@
+{
+  "slug": "mindblow",
+  "name": "mindblow",
+  "tagline": {
+    "pt": "Notas minimalistas e self-hosted: moram em cada aparelho, funcionam sem internet e se sincronizam pela tailnet.",
+    "en": "Minimal self-hosted notes: they live on each device, work offline and sync over the tailnet."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-11-11",
+  "tags": [
+    "notes",
+    "self-hosted",
+    "tailscale",
+    "android"
+  ],
+  "links": {
+    "site": "https://mindblow-org.github.io/site/"
+  },
+  "repos": [
+    {
+      "name": "desktop",
+      "org": "mindblow-org",
+      "visibility": "public",
+      "stack": [
+        "tauri",
+        "rust",
+        "svelte",
+        "typescript",
+        "axum",
+        "sqlite"
+      ],
+      "github": {
+        "id": "R_kgDOVq7xnw",
+        "description": "Notas minimalistas que moram numa máquina só e aparecem em todos os seus dispositivos pela tailnet",
+        "topics": [
+          "axum",
+          "notes",
+          "rust",
+          "self-hosted",
+          "sqlite",
+          "svelte",
+          "tailscale",
+          "tauri"
+        ],
+        "languages": {
+          "Rust": 144098,
+          "Svelte": 139778,
+          "TypeScript": 112421,
+          "Shell": 6673,
+          "CSS": 4660,
+          "HTML": 609,
+          "JavaScript": 55
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-11-11T17:45:47Z",
+        "pushed": "2026-12-23T18:53:40Z",
+        "release": {
+          "tag": "v0.3.7",
+          "at": "2026-12-23T18:53:41Z"
+        },
+        "ci": "success",
+        "commit": {
+          "sha": "d42d163526ceed07c94f140be236279da7e9bd57",
+          "message": "build: versão 0.3.7",
+          "at": "2026-12-23T18:42:32Z",
+          "url": "https://github.com/mindblow-org/desktop/commit/d42d163526ceed07c94f140be236279da7e9bd57"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    },
+    {
+      "name": "android",
+      "org": "mindblow-org",
+      "visibility": "public",
+      "stack": [
+        "kotlin"
+      ],
+      "github": {
+        "id": "R_kgDOVrF6NA",
+        "description": "O mindblow no Android: casca leve com QR, compartilhar, atalhos e widget",
+        "topics": [
+          "android",
+          "kotlin",
+          "notes",
+          "self-hosted",
+          "tailscale",
+          "webview"
+        ],
+        "languages": {
+          "Kotlin": 24632
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-11-11T20:35:33Z",
+        "pushed": "2026-11-13T12:24:36Z",
+        "release": {
+          "tag": "v0.3.2",
+          "at": "2026-11-13T12:24:37Z"
+        },
+        "ci": "success",
+        "commit": {
+          "sha": "3bf4d2546a198b1a1d8140278950362b7e98def0",
+          "message": "build: versão 0.3.2",
+          "at": "2026-11-12T19:27:45Z",
+          "url": "https://github.com/mindblow-org/android/commit/3bf4d2546a198b1a1d8140278950362b7e98def0"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    },
+    {
+      "name": "site",
+      "org": "mindblow-org",
+      "visibility": "public",
+      "stack": [
+        "html",
+        "css",
+        "javascript"
+      ],
+      "github": {
+        "id": "R_kgDOVrC9rA",
+        "description": "Site do mindblow, feito para parecer o próprio app",
+        "homepage": "https://mindblow-org.github.io/site/",
+        "topics": [
+          "landing-page",
+          "static-site",
+          "mindblow"
+        ],
+        "languages": {
+          "HTML": 36190,
+          "CSS": 26541,
+          "JavaScript": 25648
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-11-11T19:44:05Z",
+        "pushed": "2026-11-12T14:08:04Z",
+        "ci": "success",
+        "commit": {
+          "sha": "f1224baff4489825fcb7303563c12106ea099288",
+          "message": "Download aponta para a v0.3.1 e o Linux instala pelo curl",
+          "at": "2026-11-12T14:06:39Z",
+          "url": "https://github.com/mindblow-org/site/commit/f1224baff4489825fcb7303563c12106ea099288"
+        },
+        "deploy": {
+          "environment": "github-pages",
+          "state": "success",
+          "at": "2026-11-12T14:07:52Z"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/mindblow/icon.svg",
+    "shots": [
+      "https://valb-mig.github.io/cortex.public/projects/mindblow/shots/01-grid.png",
+      "https://valb-mig.github.io/cortex.public/projects/mindblow/shots/02-board.png",
+      "https://valb-mig.github.io/cortex.public/projects/mindblow/shots/03-mobile.png"
+    ]
+  }
+}

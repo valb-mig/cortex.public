@@ -1,0 +1,100 @@
+{
+  "slug": "about",
+  "name": "about",
+  "tagline": {
+    "pt": "App desktop para Linux e Windows que organiza sessões de agentes de IA como documentos, não como chat.",
+    "en": "Desktop app for Linux and Windows that organizes AI agent sessions as documents, not as chat."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-12-22",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "opencode",
+    "mcp",
+    "local-first",
+    "linux",
+    "windows"
+  ],
+  "targets": [
+    {
+      "kind": "desktop",
+      "os": [
+        "linux"
+      ],
+      "install": [
+        "curl -fsSL https://github.com/valb-mig/about/releases/latest/download/install.sh | bash"
+      ]
+    },
+    {
+      "kind": "desktop",
+      "os": [
+        "windows"
+      ],
+      "download": "https://github.com/valb-mig/about/releases/latest/download/about-setup.exe",
+      "install": [
+        "irm https://raw.githubusercontent.com/valb-mig/about/main/deploy/install.ps1 | iex"
+      ]
+    }
+  ],
+  "repos": [
+    {
+      "name": "about",
+      "visibility": "public",
+      "github": {
+        "id": "R_kgDOWd35Aw",
+        "description": "App desktop para Linux e Windows que organiza sessões de agentes de IA como documentos, não como chat: threads, tópicos, contextos aprovados por você e perfis isolados. Em construção.",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "desktop-app",
+          "gpui",
+          "linux",
+          "local-first",
+          "rust",
+          "agent-client-protocol",
+          "cli",
+          "opencode",
+          "windows"
+        ],
+        "languages": {
+          "Rust": 890072,
+          "Inno Setup": 15856,
+          "Shell": 6995,
+          "PowerShell": 4930,
+          "Just": 349
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-12-22T20:45:15Z",
+        "pushed": "2026-12-29T16:28:07Z",
+        "release": {
+          "tag": "v0.1.8",
+          "at": "2026-12-29T16:06:42Z"
+        },
+        "commit": {
+          "sha": "7ffe15688b21bae183b5d02c1940f7923f663e21",
+          "message": "chore: sobe a versão para 0.1.8",
+          "at": "2026-12-29T15:48:57Z",
+          "url": "https://github.com/valb-mig/about/commit/7ffe15688b21bae183b5d02c1940f7923f663e21"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/about/icon.svg",
+    "shots": [
+      "https://valb-mig.github.io/cortex.public/projects/about/shots/01-sessao.png"
+    ]
+  }
+}

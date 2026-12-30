@@ -1,0 +1,85 @@
+{
+  "slug": "dumb.db",
+  "name": "dumb.db",
+  "tagline": {
+    "pt": "Cliente de banco de dados desktop para Linux, com servidor MCP para agentes de IA.",
+    "en": "Desktop database client for Linux, with an MCP server for AI agents."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-11-27",
+  "tags": [
+    "database-client",
+    "mcp",
+    "mysql",
+    "postgresql",
+    "sqlite",
+    "linux"
+  ],
+  "repos": [
+    {
+      "name": "dumb.db",
+      "visibility": "public",
+      "stack": [
+        "tauri",
+        "rust",
+        "react",
+        "typescript",
+        "tailwindcss",
+        "codemirror",
+        "axum",
+        "sqlx"
+      ],
+      "github": {
+        "id": "R_kgDOV-jcZw",
+        "description": "Client de banco de dados desktop para Linux com servidor MCP para agentes de IA: permissões por operação, fila de aprovação e colunas mascaradas. MySQL, Postgres e SQLite. Beta.",
+        "topics": [
+          "ai-agents",
+          "database-client",
+          "desktop-app",
+          "linux",
+          "mcp",
+          "mcp-server",
+          "mysql",
+          "postgresql",
+          "react",
+          "rust",
+          "sql-client",
+          "sqlite",
+          "tauri"
+        ],
+        "languages": {
+          "TypeScript": 257798,
+          "Rust": 232193,
+          "CSS": 4078,
+          "Shell": 2041,
+          "HTML": 310
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-11-27T20:27:59Z",
+        "pushed": "2026-12-03T18:46:23Z",
+        "ci": "success",
+        "commit": {
+          "sha": "282d1b93017986fd92cb67be674816392770cff9",
+          "message": "feat: ícone na bandeja do sistema; fechar a janela esconde nela",
+          "at": "2026-12-03T18:40:14Z",
+          "url": "https://github.com/valb-mig/dumb.db/commit/282d1b93017986fd92cb67be674816392770cff9"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/dumb.db/icon.png",
+    "shots": []
+  }
+}

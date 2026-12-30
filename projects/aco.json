@@ -1,0 +1,114 @@
+{
+  "slug": "aco",
+  "name": "Aço",
+  "tagline": {
+    "pt": "Ferramentas de treino e nutrição: alunos e treinos para personal trainers, planos alimentares para nutricionistas e um app para quem treina.",
+    "en": "Workout and nutrition tools: clients and workouts for personal trainers, meal plans for nutritionists and an app for people who train."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-07-23",
+  "tags": [
+    "fitness",
+    "nutrition",
+    "personal-trainer",
+    "workout-tracker",
+    "saas"
+  ],
+  "links": {
+    "site": "https://github.com/acocorp"
+  },
+  "repos": [
+    {
+      "name": "treinaco.personal",
+      "org": "acocorp",
+      "visibility": "public",
+      "stack": [
+        "php",
+        "laravel",
+        "livewire",
+        "tailwindcss",
+        "postgresql"
+      ],
+      "github": {
+        "id": "R_kgDOUr4AAg",
+        "description": "Gestão de alunos e treinos para personal trainers: agenda, fases de treino, registro de sessões, tarefas automáticas e link de cadastro para o aluno.",
+        "topics": [
+          "fitness",
+          "laravel",
+          "livewire",
+          "saas",
+          "gym-management",
+          "multi-tenant",
+          "personal-trainer",
+          "php",
+          "postgresql",
+          "tailwindcss",
+          "web-app",
+          "workout-tracker"
+        ],
+        "languages": {
+          "PHP": 871011,
+          "Blade": 789110,
+          "JavaScript": 17874,
+          "CSS": 6524,
+          "Just": 892,
+          "Shell": 565,
+          "Dockerfile": 559
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "branch": "main",
+        "archived": false,
+        "created": "2026-09-25T21:00:00Z",
+        "pushed": "2026-12-25T15:43:10Z",
+        "ci": "success",
+        "commit": {
+          "sha": "687bc5291e4ef821deaed86fdd7ce048ab123fae",
+          "message": "feat(client): start the workout and follow it set by set",
+          "at": "2026-12-14T20:34:19Z",
+          "url": "https://github.com/acocorp/treinaco.personal/commit/687bc5291e4ef821deaed86fdd7ce048ab123fae"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    },
+    {
+      "name": "aco.exercicios",
+      "org": "acocorp",
+      "visibility": "public",
+      "github": {
+        "id": "R_kgDOWk7H7w",
+        "topics": [],
+        "languages": {},
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-12-28T12:38:59Z",
+        "pushed": "2026-12-28T12:39:05Z",
+        "commit": {
+          "sha": "43763a18517b6e6468ce1833fc28e957406f28f2",
+          "message": "feat: publica o catálogo de exercícios em JSON",
+          "at": "2026-12-28T12:38:58Z",
+          "url": "https://github.com/acocorp/aco.exercicios/commit/43763a18517b6e6468ce1833fc28e957406f28f2"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "shots": [
+      "https://valb-mig.github.io/cortex.public/projects/aco/shots/01-treinaco-personal.png"
+    ]
+  }
+}

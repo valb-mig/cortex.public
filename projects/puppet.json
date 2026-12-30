@@ -1,0 +1,87 @@
+{
+  "slug": "puppet",
+  "name": "puppet",
+  "tagline": {
+    "pt": "Controle remoto das conversas das suas IAs de código, de qualquer aparelho.",
+    "en": "Remote control for the conversations of your coding AIs, from any device."
+  },
+  "status": "active",
+  "visibility": "public",
+  "started": "2026-12-03",
+  "tags": [
+    "agent-client-protocol",
+    "claude-code",
+    "pwa",
+    "remote-control",
+    "self-hosted",
+    "tailscale"
+  ],
+  "repos": [
+    {
+      "name": "puppet",
+      "visibility": "public",
+      "stack": [
+        "rust",
+        "axum",
+        "svelte",
+        "typescript",
+        "vite",
+        "agent-client-protocol"
+      ],
+      "github": {
+        "id": "R_kgDOWF3HHQ",
+        "description": "Controle remoto das conversas das suas IAs de código, de qualquer aparelho: um serviço em cada máquina e um app só que alcança todas pela sua tailnet. Linux. Em construção.",
+        "topics": [
+          "agent-client-protocol",
+          "ai-agents",
+          "claude-code",
+          "linux",
+          "pwa",
+          "remote-control",
+          "rust",
+          "self-hosted",
+          "svelte",
+          "tailscale"
+        ],
+        "languages": {
+          "Svelte": 43048,
+          "Rust": 40862,
+          "TypeScript": 14338,
+          "CSS": 3065,
+          "Shell": 2361,
+          "JavaScript": 938,
+          "HTML": 906,
+          "Just": 299
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "issues": 0,
+        "license": "MIT",
+        "branch": "main",
+        "archived": false,
+        "created": "2026-12-03T18:39:19Z",
+        "pushed": "2026-12-03T20:45:40Z",
+        "release": {
+          "tag": "v0.1.0",
+          "at": "2026-12-03T20:45:02Z"
+        },
+        "ci": "success",
+        "commit": {
+          "sha": "609d66217a28b335e2749fa349afec48ffbdaf59",
+          "message": "docs: selo da última release no README",
+          "at": "2026-12-03T20:45:39Z",
+          "url": "https://github.com/valb-mig/puppet/commit/609d66217a28b335e2749fa349afec48ffbdaf59"
+        }
+      },
+      "assets": {
+        "shots": []
+      }
+    }
+  ],
+  "about": {},
+  "assets": {
+    "icon": "https://valb-mig.github.io/cortex.public/projects/puppet/icon.svg",
+    "shots": []
+  }
+}
